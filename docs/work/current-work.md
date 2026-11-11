@@ -33,6 +33,9 @@
 - [x] Why BRYCEN BPO follow-up: remove BPO Japan and identify BRYCEN BPO as Vietnam in the Our work introduction
 - [x] Why BRYCEN BPO follow-up: remove the Vietnam parenthetical from the Our work introduction in all languages
 - [x] Why BRYCEN BPO follow-up: make the Our Organization section follow the background image's 16:9 shape
+- [x] Header follow-up: replace inline language buttons with a globe dropdown
+- [x] Header follow-up: show full language names and selected country flag
+- [x] Header follow-up: use full viewport width and collapse tabs below 1280px
 
 ## Đang làm — Revision 3 (cập nhật & tinh chỉnh theo từng trang)
 Chạy theo thứ tự. Mỗi bước: chat mới → kiểm tra Definition of done → `git commit`.

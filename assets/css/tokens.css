@@ -22,6 +22,13 @@
   --gray-400: #98A39B;
   --gray-600: #5B665E;
 
+  /* Country flag colors used by the language picker icons */
+  --flag-vietnam-red: #DA251D;
+  --flag-vietnam-yellow: #FFFF00;
+  --flag-usa-red: #B22234;
+  --flag-usa-blue: #3C3B6E;
+  --flag-japan-red: #BC002D;
+
   /* semantic */
   --bg-dark: var(--black-900);
   --bg-dark-2: var(--charcoal-800);

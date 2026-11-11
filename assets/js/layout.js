@@ -62,18 +62,34 @@ function navigationMarkup(currentPage) {
     </ul>`;
 }
 
-function languageMarkup() {
+function languageFlagMarkup(language) {
+  const flags = {
+    vi: '<svg viewBox="0 0 24 16" focusable="false"><rect width="24" height="16" fill="var(--flag-vietnam-red)"/><path d="m12 2.2 1.4 4.1h4.4l-3.6 2.6 1.4 4.2-3.6-2.6-3.6 2.6 1.4-4.2-3.6-2.6h4.4Z" fill="var(--flag-vietnam-yellow)"/></svg>',
+    en: '<svg viewBox="0 0 24 16" focusable="false"><rect width="24" height="16" fill="var(--white)"/><path d="M0 0h24v1.23H0zm0 2.46h24v1.23H0zm0 2.46h24v1.23H0zm0 2.46h24v1.23H0zm0 2.46h24v1.23H0zm0 2.46h24v1.23H0zm0 2.46h24V16H0z" fill="var(--flag-usa-red)"/><rect width="10.5" height="8.62" fill="var(--flag-usa-blue)"/><g fill="var(--white)"><circle cx="1.6" cy="1.2" r=".3"/><circle cx="3.5" cy="1.2" r=".3"/><circle cx="5.4" cy="1.2" r=".3"/><circle cx="7.3" cy="1.2" r=".3"/><circle cx="9.2" cy="1.2" r=".3"/><circle cx="2.5" cy="2.8" r=".3"/><circle cx="4.4" cy="2.8" r=".3"/><circle cx="6.3" cy="2.8" r=".3"/><circle cx="8.2" cy="2.8" r=".3"/><circle cx="1.6" cy="4.4" r=".3"/><circle cx="3.5" cy="4.4" r=".3"/><circle cx="5.4" cy="4.4" r=".3"/><circle cx="7.3" cy="4.4" r=".3"/><circle cx="9.2" cy="4.4" r=".3"/><circle cx="2.5" cy="6" r=".3"/><circle cx="4.4" cy="6" r=".3"/><circle cx="6.3" cy="6" r=".3"/><circle cx="8.2" cy="6" r=".3"/><circle cx="1.6" cy="7.6" r=".3"/><circle cx="3.5" cy="7.6" r=".3"/><circle cx="5.4" cy="7.6" r=".3"/><circle cx="7.3" cy="7.6" r=".3"/><circle cx="9.2" cy="7.6" r=".3"/></g></svg>',
+    ja: '<svg viewBox="0 0 24 16" focusable="false"><rect width="24" height="16" fill="var(--white)"/><circle cx="12" cy="8" r="4.5" fill="var(--flag-japan-red)"/></svg>'
+  };
+
+  return `<span class="language-switch__flag" aria-hidden="true">${flags[language] ?? ''}</span>`;
+}
+
+function languageMarkup(currentLanguage) {
   return `
-    <div class="language-switch" role="group" data-i18n-attr="aria-label:ui.language">
-      <button class="language-switch__button" type="button" data-language="vi" data-i18n="ui.language_options.vi" aria-pressed="false"></button>
-      <span class="language-switch__separator" aria-hidden="true"></span>
-      <button class="language-switch__button" type="button" data-language="en" data-i18n="ui.language_options.en" aria-pressed="false"></button>
-      <span class="language-switch__separator" aria-hidden="true"></span>
-      <button class="language-switch__button" type="button" data-language="ja" data-i18n="ui.language_options.ja" aria-pressed="false"></button>
+    <div class="language-switch">
+      <button class="language-switch__toggle" type="button" aria-expanded="false" aria-controls="language-options" data-i18n-attr="aria-label:ui.language">
+        <svg class="language-switch__globe" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+        <span class="language-switch__current"></span>
+        ${languageFlagMarkup(currentLanguage)}
+        <svg class="language-switch__chevron" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4 4.5-4"/></svg>
+      </button>
+      <div class="language-switch__options" id="language-options" role="group" data-i18n-attr="aria-label:ui.language" hidden>
+        <button class="language-switch__option" type="button" data-language="vi" aria-pressed="false"><span data-i18n="ui.language_options.vi"></span>${languageFlagMarkup('vi')}</button>
+        <button class="language-switch__option" type="button" data-language="en" aria-pressed="false"><span data-i18n="ui.language_options.en"></span>${languageFlagMarkup('en')}</button>
+        <button class="language-switch__option" type="button" data-language="ja" aria-pressed="false"><span data-i18n="ui.language_options.ja"></span>${languageFlagMarkup('ja')}</button>
+      </div>
     </div>`;
 }
 
-function headerMarkup(currentPage) {
+function headerMarkup(currentPage, currentLanguage) {
   return `
     <header class="site-header">
       <div class="site-header__inner">
@@ -89,7 +105,7 @@ function headerMarkup(currentPage) {
           ${navigationMarkup(currentPage)}
         </nav>
         <div class="site-header__actions">
-          ${languageMarkup()}
+          ${languageMarkup(currentLanguage)}
           <button class="site-menu-button" type="button" aria-expanded="false" aria-controls="primary-navigation" data-i18n-attr="aria-label:ui.menu">
             <svg class="site-menu-button__open-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <path d="M4 7h16M4 12h16M4 17h16" />
@@ -220,10 +236,32 @@ function setDropdownOpen(header, open, focusFirst = false) {
   }
 }
 
-function updateLanguageButtons(header, language) {
+function updateLanguageButtons(header, language, i18n) {
   header.querySelectorAll('[data-language]').forEach((button) => {
     button.setAttribute('aria-pressed', String(button.dataset.language === language));
   });
+  const currentLanguage = header.querySelector('.language-switch__current');
+  if (currentLanguage) {
+    currentLanguage.textContent = i18n.t(`ui.language_options.${language}`);
+  }
+  const currentFlag = header.querySelector('.language-switch__toggle .language-switch__flag');
+  if (currentFlag) {
+    currentFlag.outerHTML = languageFlagMarkup(language);
+  }
+}
+
+function setLanguageMenuOpen(header, open, focusFirst = false) {
+  const toggle = header.querySelector('.language-switch__toggle');
+  const options = header.querySelector('.language-switch__options');
+  if (!toggle || !options) {
+    return;
+  }
+
+  toggle.setAttribute('aria-expanded', String(open));
+  options.hidden = !open;
+  if (focusFirst && open) {
+    options.querySelector('[data-language]')?.focus();
+  }
 }
 
 function updateUrlLanguage(language) {
@@ -236,6 +274,7 @@ function initializeInteractions(header, i18n) {
   const menuButton = header.querySelector('.site-menu-button');
   const nav = header.querySelector('.site-nav');
   const dropdownToggle = header.querySelector('.site-nav__toggle');
+  const languageToggle = header.querySelector('.language-switch__toggle');
 
   const updateNavigationMode = () => {
     const isMobile = window.matchMedia('(max-width: 1279px)').matches;
@@ -254,6 +293,10 @@ function initializeInteractions(header, i18n) {
 
   dropdownToggle.addEventListener('click', () => {
     setDropdownOpen(header, dropdownToggle.getAttribute('aria-expanded') !== 'true');
+  });
+
+  languageToggle.addEventListener('click', () => {
+    setLanguageMenuOpen(header, languageToggle.getAttribute('aria-expanded') !== 'true');
   });
 
   nav.addEventListener('keydown', (event) => {
@@ -300,12 +343,14 @@ function initializeInteractions(header, i18n) {
     }
     const language = languageButton.dataset.language;
     updateUrlLanguage(language);
+    setLanguageMenuOpen(header, false);
     await window.setSiteLanguage(language);
   });
 
   document.addEventListener('click', (event) => {
     if (!header.contains(event.target)) {
       closeDropdown(header);
+      setLanguageMenuOpen(header, false);
       if (menuButton.getAttribute('aria-expanded') === 'true') {
         setMenuOpen(header, false);
       }
@@ -314,6 +359,9 @@ function initializeInteractions(header, i18n) {
 
     if (!event.target.closest('.site-nav__item--services')) {
       closeDropdown(header);
+    }
+    if (!event.target.closest('.language-switch')) {
+      setLanguageMenuOpen(header, false);
     }
     if (
       menuButton.getAttribute('aria-expanded') === 'true'
@@ -328,6 +376,10 @@ function initializeInteractions(header, i18n) {
     if (event.key !== 'Escape') {
       return;
     }
+    if (languageToggle.getAttribute('aria-expanded') === 'true') {
+      setLanguageMenuOpen(header, false);
+      languageToggle.focus();
+    }
     closeDropdown(header);
     if (menuButton.getAttribute('aria-expanded') === 'true') {
       setMenuOpen(header, false);
@@ -336,10 +388,10 @@ function initializeInteractions(header, i18n) {
   });
 
   document.addEventListener('langchange', (event) => {
-    updateLanguageButtons(header, event.detail?.language ?? i18n.language);
+    updateLanguageButtons(header, event.detail?.language ?? i18n.language, i18n);
   });
 
-  updateLanguageButtons(header, i18n.language);
+  updateLanguageButtons(header, i18n.language, i18n);
 }
 
 function ensureBackToTopStyles() {
@@ -364,7 +416,7 @@ export async function initializeLayout(i18n) {
   }
 
   ensureBackToTopStyles();
-  headerTarget.innerHTML = headerMarkup(currentPage);
+  headerTarget.innerHTML = headerMarkup(currentPage, i18n.language);
   footerTarget.innerHTML = footerMarkup(i18n.siteConfig, i18n.content);
   initializeInteractions(headerTarget, i18n);
   initializeBackToTop(i18n);
