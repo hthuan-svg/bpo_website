@@ -28,11 +28,11 @@ Verified contrast: white on black 19.3 · gray-400 on black 7.4 · green-500 on 
 **Never** use green-500/green-600 as *text* on white or light grey (fails AA) — use `--green-700`.
 
 ## Section rhythm
-Header, hero and footer are **black**. Between them alternate **dark** (`--bg-dark`, `--bg-dark-2`) and **light** (`--bg-light`, `--bg-light-2`) sections, never more than two of the same kind in a row. Cards on dark: `--surface-dark` + 1px `--line-dark`. Cards on light: white + `--shadow-light`.
+The header is **white**; the hero and footer are **black**. Between them alternate **dark** (`--bg-dark`, `--bg-dark-2`) and **light** (`--bg-light`, `--bg-light-2`) sections, never more than two of the same kind in a row. Cards on dark: `--surface-dark` + 1px `--line-dark`. Cards on light: white + `--shadow-light`.
 Logos: dark surfaces → slot `company_logo_on_dark`; light surfaces → `company_logo`. Images with a white background (timeline icons, SUBARU logo, ISO certificates, award badge) sit on a light rounded "mat" when placed on dark.
 
 ## Components (token-based)
-Buttons: primary (green bg, black text), secondary (outline green on dark / outline black on light), text link with "↗". Tabs (header, in-page, filters): pill with green active indicator. Badges: status **Open** (green), **Closed** (grey), **Coming soon** (outline). Cards, stat card with image, timeline, logo pill, sticky vertical side-nav, **marquee strip**, lightbox, placeholder frame (dashed green on charcoal), breadcrumb, back-to-top (green ring on black).
+Buttons: primary (green bg, black text), secondary (outline green on dark / outline black on light; preserve white text on hover over dark), text link with "↗". Tabs (header, in-page, filters): pill with green active indicator. Badges: status **Open** (green), **Closed** (grey), **Coming soon** (outline). Cards, stat card with image, timeline, logo pill, sticky vertical side-nav, **marquee strip**, lightbox, placeholder frame (dashed green on charcoal), breadcrumb, back-to-top (green ring on black).
 Typography: Inter + Be Vietnam Pro + Noto Sans JP with system fallbacks; fluid sizes via `clamp()`; line-height 1.7; Japanese `word-break:keep-all; line-break:strict`.
 Home hero pattern: subtle stylised lettering — large outlined "BPO"/"AI" glyphs plus a fine dot grid in low-opacity green/grey, drawn with inline SVG/CSS (no image file).
 Motion: reveal-on-scroll 300–500 ms; marquee = linear loop that pauses on hover/focus; **all disabled under `prefers-reduced-motion`** (marquee becomes a scrollable row).

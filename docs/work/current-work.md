@@ -9,6 +9,7 @@
 - [x] Why BRYCEN BPO follow-up: add a Contact us CTA at the bottom
 - [x] Why BRYCEN BPO follow-up: center the People section background image
 - [x] Why BRYCEN BPO follow-up: add a little vertical space to the People section
+- [x] Why BRYCEN BPO follow-up: show the People image slides over a 50%-transparent black background
 - [x] Why BRYCEN BPO follow-up: move work process, quality control, and information security under Our Principles
 - [x] Why BRYCEN BPO follow-up: split work process, quality control, and information security into separate sections styled like Our Principles
 - [x] Why BRYCEN BPO follow-up: rename the public page label in all languages
@@ -35,7 +36,29 @@
 - [x] Why BRYCEN BPO follow-up: make the Our Organization section follow the background image's 16:9 shape
 - [x] Header follow-up: replace inline language buttons with a globe dropdown
 - [x] Header follow-up: show full language names and selected country flag
-- [x] Header follow-up: use full viewport width and collapse tabs below 1280px
+- [x] Header follow-up: use full viewport width and collapse tabs below 1800px
+- [x] Header follow-up: make the company logo larger
+- [x] Header follow-up: keep the selected language control at a fixed size
+- [x] Why BRYCEN BPO follow-up: allow Japanese text to wrap inside Organization cards
+- [x] Footer follow-up: group quick links into main pages and Why BRYCEN BPO/services columns without wrapping
+- [x] Why BRYCEN BPO follow-up: let the Organization section grow so all cards stay over the background image on smaller screens
+- [x] Header follow-up: keep the header visible while scrolling with a 50% transparent background
+- [x] Header follow-up: match the company logo height to the BPO wordmark
+- [x] Header follow-up: make navigation tabs larger, bold, and high contrast
+- [x] Header follow-up: show a full-height hamburger menu panel on smaller screens
+- [x] Header follow-up: use a white background and rounded green fill for the selected tab
+- [x] Add the shared Contact CTA to the end of Achievements, Vision, News, and Recruitment pages
+- [x] Add the shared Contact CTA to the end of the About page
+- [x] Show configured email and phone links before the Contact button in every Contact CTA section
+- [x] Style Contact CTA labels white and bold, with brighter green contact links
+- [x] Break the footer division name before "(Business Process Outsourcing)"
+- [x] Match the Why BRYCEN BPO Contact section to the shared CTA design
+- [x] Add phone and envelope icons to Contact buttons site-wide
+- [x] Use the shared Contact section on the Services overview and all service pages
+- [x] Make the AI Training Data Creation Contact section full page width with space above it
+- [x] Keep the Home hero secondary button text white on hover
+- [x] Increase the Home certification image frame to 16rem
+- [x] Match Why BRYCEN BPO information security certificates to Home's Certifications layout
 
 ## Đang làm — Revision 3 (cập nhật & tinh chỉnh theo từng trang)
 Chạy theo thứ tự. Mỗi bước: chat mới → kiểm tra Definition of done → `git commit`.

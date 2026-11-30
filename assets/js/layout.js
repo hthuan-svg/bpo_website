@@ -94,7 +94,7 @@ function headerMarkup(currentPage, currentLanguage) {
     <header class="site-header">
       <div class="site-header__inner">
         <a class="site-header__brand" href="index.html" data-i18n-attr="aria-label:ui.nav.home">
-          <img class="site-header__logo" data-img="company_logo_on_dark">
+          <img class="site-header__logo" data-img="company_logo">
           <span class="site-header__brand-mark" data-i18n="ui.brand.dept_short"></span>
           <span class="site-header__brand-copy">
             <span class="site-header__brand-dept" data-i18n="ui.brand.dept_full"></span>
@@ -130,10 +130,97 @@ function socialIconMarkup(network) {
   return icons[network];
 }
 
+export function initializeContactCtaDetails(i18n) {
+  const contact = i18n.siteConfig.contact ?? {};
+  const fields = [
+    { key: 'email', label: 'ui.footer.email', prefix: 'mailto:' },
+    { key: 'phone', label: 'ui.footer.phone', prefix: 'tel:' }
+  ];
+
+  document.querySelectorAll('[data-contact-details]').forEach((container) => {
+    const details = [];
+
+    fields.forEach((field) => {
+      const configuredValue = contact[field.key];
+      const value = typeof configuredValue === 'string' ? configuredValue.trim() : '';
+      if (!value) {
+        return;
+      }
+
+      const row = document.createElement('p');
+      row.className = 'contact-cta__detail';
+
+      const label = document.createElement('span');
+      label.textContent = i18n.t(field.label);
+
+      const link = document.createElement('a');
+      link.href = `${field.prefix}${value}`;
+      link.textContent = value;
+
+      row.append(label, link);
+      details.push(row);
+    });
+
+    container.replaceChildren(...details);
+    container.hidden = details.length === 0;
+  });
+}
+
+function createContactButtonIcons() {
+  const namespace = 'http://www.w3.org/2000/svg';
+  const icons = document.createElement('span');
+  icons.className = 'contact-button__icons';
+  icons.setAttribute('aria-hidden', 'true');
+
+  const paths = [
+    'M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.2 18.85a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.58 2.8.7A2 2 0 0 1 22 16.92z',
+    'M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z M22 6l-10 7L2 6'
+  ];
+
+  paths.forEach((pathData) => {
+    const icon = document.createElementNS(namespace, 'svg');
+    icon.setAttribute('viewBox', '0 0 24 24');
+    icon.setAttribute('focusable', 'false');
+    icon.classList.add('contact-button__icon');
+
+    const path = document.createElementNS(namespace, 'path');
+    path.setAttribute('d', pathData);
+    icon.append(path);
+    icons.append(icon);
+  });
+
+  return icons;
+}
+
+export function initializeContactButtonIcons() {
+  document.querySelectorAll('a.button[href="contact.html"]').forEach((button) => {
+    if (button.querySelector('.contact-button__icons')) {
+      return;
+    }
+
+    button.prepend(createContactButtonIcons());
+  });
+}
+
 function footerMarkup(siteConfig, content) {
-  const quickLinks = pageLinks
+  const mainPageLinks = ['index', 'about', 'achievements', 'vision', 'news', 'recruits', 'subaru', 'contact'];
+  const whyAndServiceLinks = [
+    'why_bpo',
+    'services',
+    'services-annotation',
+    'services-collection',
+    'services-data-engineering'
+  ];
+  const footerLinkList = (pages) => pages
+    .map((page) => pageLinks.find((link) => link.page === page))
+    .filter((link) => link)
     .map((link) => `<li><a href="${link.file}" data-i18n="ui.nav.${link.key}"></a></li>`)
     .join('');
+  const quickLinks = `
+    <div class="site-footer__link-columns">
+      <ul class="site-footer__link-list">${footerLinkList(mainPageLinks)}</ul>
+      <ul class="site-footer__link-list">${footerLinkList(whyAndServiceLinks)}</ul>
+    </div>`;
   const configuredSocialNetworks = socialNetworks.filter((network) => (
     siteConfig.social?.[network]
   ));
@@ -191,7 +278,7 @@ function footerMarkup(siteConfig, content) {
         </div>` : ''}
         <nav class="site-footer__links" data-i18n-attr="aria-label:ui.quick_links">
           <h2 class="site-footer__heading" data-i18n="ui.quick_links"></h2>
-          <ul>${quickLinks}</ul>
+          ${quickLinks}
         </nav>
         <div class="site-footer__end">
           <a class="site-footer__parent-link" data-config="parentCompanySite" data-i18n="ui.parent_site" target="_blank" rel="noopener noreferrer"></a>
@@ -418,6 +505,7 @@ export async function initializeLayout(i18n) {
   ensureBackToTopStyles();
   headerTarget.innerHTML = headerMarkup(currentPage, i18n.language);
   footerTarget.innerHTML = footerMarkup(i18n.siteConfig, i18n.content);
+  initializeContactCtaDetails(i18n);
   initializeInteractions(headerTarget, i18n);
   initializeBackToTop(i18n);
 }

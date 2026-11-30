@@ -1,6 +1,10 @@
 // Starts localization, shared layout, page rendering, and page behaviors.
 import { initI18n } from './i18n.js';
-import { initializeLayout } from './layout.js';
+import {
+  initializeContactButtonIcons,
+  initializeContactCtaDetails,
+  initializeLayout
+} from './layout.js';
 import { renderPage } from './render.js';
 import { initReveal } from './reveal.js';
 import { initHomeCounters } from './home.js';
@@ -64,6 +68,8 @@ async function start() {
       renderServices(i18n);
       renderWhyBpoPages(i18n);
       initializeContact(i18n);
+      initializeContactCtaDetails(i18n);
+      initializeContactButtonIcons();
       initializeMarquee();
       initReveal();
       initHomeCounters();
@@ -76,6 +82,8 @@ async function start() {
     renderServices(i18n);
     renderWhyBpoPages(i18n);
     initializeContact(i18n);
+    initializeContactCtaDetails(i18n);
+    initializeContactButtonIcons();
     initializeMarquee();
     initReveal();
     initHomeCounters();

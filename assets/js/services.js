@@ -126,27 +126,24 @@ function createServiceNavigation(context, page) {
 }
 
 function createContactCta(context) {
-  const section = createElement('section', 'services-cta section-shell');
-  const link = createElement('a', 'button button--primary', context.t('ui.nav.contact'));
-  link.href = 'contact.html';
-  section.append(link);
-  return section;
-}
-
-function createOverviewContactCta(context) {
   const section = createElement('section', 'home-cta-band');
   const inner = createElement('div', 'home-cta-band__inner page-container');
   inner.dataset.reveal = '';
 
+  const title = createElement('h2', '', context.t('home.cta.title'));
+  title.id = 'services-contact-cta-title';
+  section.setAttribute('aria-labelledby', title.id);
   const copy = createElement('div');
-  copy.append(
-    createElement('h2', '', context.t('home.cta.title')),
-    createElement('p', '', context.t('home.cta.text'))
-  );
+  copy.append(title, createElement('p', '', context.t('home.cta.text')));
+
+  const actions = createElement('div', 'contact-cta__actions');
+  const details = createElement('div', 'contact-cta__details');
+  details.dataset.contactDetails = '';
 
   const link = createElement('a', 'button button--primary', context.t('home.cta.button'));
   link.href = 'contact.html';
-  inner.append(copy, link);
+  actions.append(details, link);
+  inner.append(copy, actions);
   section.append(inner);
   return section;
 }
@@ -217,7 +214,7 @@ function renderOverview(context, main) {
   container.append(cards);
 
   intro.append(container);
-  main.append(intro, createOverviewContactCta(context));
+  main.append(intro, createContactCta(context));
 }
 
 function createAnnotationRow(context, modality, type, index) {
@@ -381,24 +378,6 @@ function createAnnotationUsecases(context) {
   return section;
 }
 
-function createAnnotationCta(context) {
-  const section = createElement('section', 'annotation-cta');
-  const container = createElement('div', 'page-container');
-  const band = createElement('div', 'annotation-cta__band');
-  const copy = createElement('div', 'annotation-cta__copy');
-  copy.append(
-    createElement('p', 'eyebrow', context.t('ui.nav.contact')),
-    createElement('h2', 'annotation-cta__title', context.t('services.annotation.cta.title')),
-    createElement('p', 'annotation-cta__text', context.t('services.annotation.cta.text'))
-  );
-  const link = createElement('a', 'button button--primary', context.t('services.annotation.cta.button'));
-  link.href = 'contact.html';
-  band.append(copy, link);
-  container.append(band);
-  section.append(container);
-  return section;
-}
-
 function createAnnotationMarquee(context, slotNames) {
   const strip = createElement('div', 'annotation-marquee');
   const track = createElement('div', 'marquee__track');
@@ -475,17 +454,12 @@ function renderAnnotation(context, main) {
     modalitiesWrapper.append(section);
   });
 
-  stack.append(
-    usecases,
-    modalitiesWrapper,
-    createAnnotationCta(context)
-  );
+  stack.append(usecases, modalitiesWrapper);
   layout.append(sideNav, stack);
 
-  main.append(hero, layout);
+  main.append(hero, layout, createContactCta(context));
 
   bindAnnotationSideNav();
-  initializeMarquee(main);
 }
 
 function createCollectionItem(context, item) {

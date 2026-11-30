@@ -695,7 +695,7 @@ body[data-page="recruits"] .is-placeholder {
 
 .home-certification__image-frame {
   display: grid;
-  width: 9rem;
+  width: min(100%, 16rem);
   aspect-ratio: 1;
   place-items: center;
 }
@@ -978,6 +978,10 @@ body[data-page="recruits"] .is-placeholder {
   background: var(--brand-100);
 }
 
+body[data-page="services-annotation"] .home-cta-band {
+  margin-block-start: var(--space-5);
+}
+
 .home-cta-band__inner {
   display: flex;
   min-width: 0;
@@ -995,6 +999,53 @@ body[data-page="recruits"] .is-placeholder {
 .home-cta-band p {
   min-width: 0;
   overflow-wrap: anywhere;
+}
+
+.contact-cta__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.contact-cta__details {
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line-dark);
+  border-radius: var(--radius-m);
+  background: var(--black-900);
+}
+
+.contact-cta__details[hidden] {
+  display: none;
+}
+
+.contact-cta__detail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-2);
+  margin: 0;
+  font-size: .9rem;
+  overflow-wrap: anywhere;
+}
+
+.contact-cta__detail > span {
+  color: var(--white);
+  font-weight: 700;
+}
+
+.contact-cta__detail > a {
+  color: var(--green-400);
+  font-weight: 700;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.contact-cta__detail > a:hover {
+  text-decoration: underline;
+  text-underline-offset: .2em;
 }
 
 .subaru-page {
@@ -1194,6 +1245,13 @@ body[data-page="recruits"] .is-placeholder {
   }
 
   .subaru-cta__panel {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+@media (min-width: 960px) {
+  .contact-cta__actions {
     flex-direction: row;
     align-items: center;
   }
@@ -2196,39 +2254,6 @@ body[data-page="recruits"] .is-placeholder {
   object-fit: contain;
 }
 
-.annotation-cta__band {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-4);
-  align-items: flex-start;
-  justify-content: space-between;
-  padding: clamp(var(--space-4), 4vw, var(--space-5));
-  border-radius: var(--radius-l);
-  background: linear-gradient(135deg, var(--brand-100), rgba(31, 167, 160, .08));
-}
-
-.annotation-cta {
-  padding-bottom: var(--space-7);
-}
-
-.annotation-cta__copy {
-  display: grid;
-  min-width: 0;
-  max-width: 100%;
-  gap: var(--space-2);
-  overflow-wrap: anywhere;
-}
-
-.annotation-cta__title {
-  margin: 0;
-  font-size: clamp(1.7rem, 1.3rem + 1.4vw, 2.7rem);
-}
-
-.annotation-cta__text {
-  margin: 0;
-  color: var(--ink-500);
-}
-
 .service-group__title {
   margin-bottom: var(--space-4);
   font-size: clamp(1.7rem, 1.3rem + 1.8vw, 2.5rem);
@@ -2304,12 +2329,6 @@ body[data-page="recruits"] .is-placeholder {
   width: 100%;
   border-radius: var(--radius-l);
   box-shadow: var(--shadow-s);
-}
-
-.services-cta {
-  display: flex;
-  justify-content: center;
-  padding-block: var(--space-5) var(--space-6);
 }
 
 .service-collection__status {
@@ -2756,7 +2775,6 @@ a.contact-card__value {
   isolation: isolate;
   display: grid;
   aspect-ratio: 16 / 9;
-  min-height: 0;
   align-items: center;
 }
 
@@ -2876,6 +2894,10 @@ a.contact-card__value {
 .why_bpo-org__highlight-text {
   margin: 0;
   color: var(--gray-200);
+}
+
+html[lang="ja"] .why_bpo-org__highlight :is(.why_bpo-org__highlight-title, .why_bpo-org__highlight-text) {
+  word-break: normal;
 }
 
 .why_bpo-org__lead {
@@ -3058,32 +3080,9 @@ a.contact-card__value {
 
 .why_bpo-security__certifications {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-3);
   margin-top: var(--space-5);
-}
-
-.why_bpo-security__certification {
-  display: grid;
-  justify-items: center;
-  gap: var(--space-3);
-  padding: var(--space-4);
-  border: 1px solid var(--gray-200);
-  border-radius: var(--radius-m);
-  background: var(--bg-light);
-  box-shadow: var(--shadow-light);
-  text-align: center;
-}
-
-.why_bpo-security__certification .home-certification__image {
-  width: min(100%, 8rem);
-  height: auto;
-  aspect-ratio: 3 / 4;
-  object-fit: contain;
-}
-
-.why_bpo-security__certification .home-certification__name {
-  color: var(--text-on-light);
 }
 
 .why_bpo-people__timeline {
@@ -3148,7 +3147,7 @@ a.contact-card__value {
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: var(--radius-m);
-  background: var(--bg);
+  background: color-mix(in srgb, var(--black-900) 50%, transparent);
 }
 
 .why_bpo-people__showcase .marquee__item {
@@ -3167,6 +3166,12 @@ a.contact-card__value {
 
   .why_bpo-principles__list {
     grid-template-rows: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 700px) {
+  .why_bpo-security__certifications {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
