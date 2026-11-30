@@ -9,8 +9,14 @@ docs/
 tools/
 AGENTS.md
 CLAUDE.md
+MANIFEST.md
+README.md
+validate.bat
+validation-report*.txt
 .github/
 .git/
+.gitignore
+.deployignore
 node_modules/
 assets/styleguide.html
 release/

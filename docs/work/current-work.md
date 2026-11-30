@@ -75,6 +75,9 @@
 - [x] Show an interactive map on the Contact page using `contact.mapEmbedUrl`
 - [x] Place an Email label above the Contact page email address
 - [x] Remove the separate Map link below the embedded Contact map
+- [x] Package the current website into `dist/` (local bundle only; not deployed)
+- [x] Allow Japanese text to wrap inside the Home Latest News cards
+- [x] Update the annotation market No. 1 news item to 2025 in all languages
 
 ## Đang làm — Revision 3 (cập nhật & tinh chỉnh theo từng trang)
 Chạy theo thứ tự. Mỗi bước: chat mới → kiểm tra Definition of done → `git commit`.
@@ -100,5 +103,5 @@ Chạy theo thứ tự. Mỗi bước: chat mới → kiểm tra Definition of d
 - [ ] Điền `[CẦN BỔ SUNG]` (người phụ trách thông tin cá nhân, nội dung Thu thập dữ liệu…)
 - [ ] Giải quyết các câu hỏi trong `decisions-and-open-questions.md`
 - [ ] `docs/release/publish-checklist.md`
-- [ ] Đóng gói & đưa lên mạng: `/deploy-package`
+- [ ] Đưa website lên mạng: `/deploy-package` (gói `dist/` đã tạo; triển khai vẫn chờ checklist)
 - [ ] (Tuỳ chọn) Prerender cho SEO: xem `docs/prompts/helper-prompts.md`

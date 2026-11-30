@@ -4,7 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const releaseDir = path.join(root, 'release');
+const distDir = path.join(root, 'dist');
 const ignoreFile = path.join(root, '.deployignore');
 const defaultIgnorePatterns = ['assets/images/_unused', 'content/_backup_', 'revision2', 'revision3', 'docs'];
 
@@ -32,7 +32,7 @@ function matchesPattern(normalizedPath, pattern) {
 
 function isIgnored(relativePath) {
   const normalized = relativePath.replace(/\\/g, '/').replace(/^\.\//, '').replace(/\/+$/, '');
-  if (!normalized || normalized === 'release') return true;
+  if (!normalized || normalized === 'dist' || normalized === 'release') return true;
   return patterns.some((pattern) => matchesPattern(normalized, pattern));
 }
 
@@ -55,10 +55,10 @@ function walk(sourceDir, targetDir) {
 }
 
 function main() {
-  fs.rmSync(releaseDir, { recursive: true, force: true });
-  fs.mkdirSync(releaseDir, { recursive: true });
-  walk(root, releaseDir);
-  console.log(`✔ Release package created in ${path.relative(root, releaseDir)}`);
+  fs.rmSync(distDir, { recursive: true, force: true });
+  fs.mkdirSync(distDir, { recursive: true });
+  walk(root, distDir);
+  console.log(`✔ Release package created in ${path.relative(root, distDir)}`);
   console.log(`Ignored patterns: ${patterns.join(', ') || '(none)'}`);
 }
 
