@@ -75,7 +75,7 @@
 - [x] Show an interactive map on the Contact page using `contact.mapEmbedUrl`
 - [x] Place an Email label above the Contact page email address
 - [x] Remove the separate Map link below the embedded Contact map
-- [x] Package the current website into `dist/` (local bundle only; not deployed)
+- [x] Package the current website into `dist/bpo_website_261130/` (local bundle only; not deployed)
 - [x] Allow Japanese text to wrap inside the Home Latest News cards
 - [x] Update the annotation market No. 1 news item to 2025 in all languages
 

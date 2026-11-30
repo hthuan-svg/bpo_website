@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const distDir = path.join(root, 'dist');
+const packageDir = path.join(distDir, 'bpo_website_261130');
 const ignoreFile = path.join(root, '.deployignore');
 const defaultIgnorePatterns = ['assets/images/_unused', 'content/_backup_', 'revision2', 'revision3', 'docs'];
 
@@ -56,9 +57,9 @@ function walk(sourceDir, targetDir) {
 
 function main() {
   fs.rmSync(distDir, { recursive: true, force: true });
-  fs.mkdirSync(distDir, { recursive: true });
-  walk(root, distDir);
-  console.log(`✔ Release package created in ${path.relative(root, distDir)}`);
+  fs.mkdirSync(packageDir, { recursive: true });
+  walk(root, packageDir);
+  console.log(`✔ Release package created in ${path.relative(root, packageDir)}`);
   console.log(`Ignored patterns: ${patterns.join(', ') || '(none)'}`);
 }
 
