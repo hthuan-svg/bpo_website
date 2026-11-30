@@ -881,7 +881,7 @@
     "lead": "Contact us about AI training data creation and collection — questions, consultations and quotations are all welcome.",
     "labels": {
       "address": "Address",
-      "email": "Email",
+      "email": "Email:",
       "phone": "Phone",
       "hours": "Business hours",
       "map": "Map"

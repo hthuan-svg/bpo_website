@@ -71,6 +71,10 @@
 - [x] Add AI Training Data Collection content in all languages and change its status to Open
 - [x] Hide the Open status badge on the AI Training Data Collection page
 - [x] Include 3D data in the AI Training Data Collection copy
+- [x] Show Facebook and YouTube logos on the Contact page
+- [x] Show an interactive map on the Contact page using `contact.mapEmbedUrl`
+- [x] Place an Email label above the Contact page email address
+- [x] Remove the separate Map link below the embedded Contact map
 
 ## Đang làm — Revision 3 (cập nhật & tinh chỉnh theo từng trang)
 Chạy theo thứ tự. Mỗi bước: chat mới → kiểm tra Definition of done → `git commit`.

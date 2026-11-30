@@ -119,7 +119,7 @@ function headerMarkup(currentPage, currentLanguage) {
     </header>`;
 }
 
-function socialIconMarkup(network) {
+export function socialIconMarkup(network) {
   const icons = {
     facebook: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 21v-8h3l.5-3H14V8.1c0-.9.3-1.6 1.7-1.6h1.9V3.8c-.3 0-1.4-.1-2.7-.1-2.7 0-4.6 1.6-4.6 4.7V10H7.5v3h2.8v8H14Z" /></svg>',
     youtube: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4" /><path class="site-social__youtube-play" d="m10 8.5 6 3.5-6 3.5z" /></svg>',

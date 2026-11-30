@@ -97,12 +97,17 @@
             <h2 data-i18n="contact.company_panel.title"></h2>
             <p class="contact-company__name" data-i18n="ui.brand.dept_full"></p>
             <div class="contact-company__offices" data-contact-offices></div>
-            <a class="contact-company__line" data-contact-email hidden></a>
+            <div class="contact-company__email" data-contact-email-wrap hidden>
+              <h3 data-i18n="contact.labels.email"></h3>
+              <a class="contact-company__line" data-contact-email></a>
+            </div>
             <div class="contact-callout" data-contact-phone-wrap hidden>
               <h3 data-i18n="contact.company_panel.call_title"></h3>
               <a data-contact-phone></a>
             </div>
-            <a class="contact-company__map" data-contact-map hidden target="_blank" rel="noopener noreferrer" data-i18n="contact.labels.map"></a>
+            <div class="contact-company__map-wrap" data-contact-map-container hidden>
+              <iframe class="contact-company__map" data-contact-map title="" data-i18n-attr="title:contact.labels.map" loading="lazy" referrerpolicy="no-referrer" allowfullscreen></iframe>
+            </div>
             <div class="contact-company__social" data-contact-socials></div>
           </aside>
         </div>

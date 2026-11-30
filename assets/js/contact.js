@@ -1,4 +1,6 @@
 // Builds the localized contact panel and manages form review and delivery.
+import { socialIconMarkup } from './layout.js';
+
 const networks = ['facebook', 'youtube', 'linkedin', 'instagram', 'zalo'];
 
 function element(tag, className, text = '') {
@@ -72,7 +74,7 @@ function renderContact(context) {
 
   const email = String(config.email ?? '').trim();
   const emailLink = document.querySelector('[data-contact-email]');
-  emailLink.hidden = !email;
+  document.querySelector('[data-contact-email-wrap]').hidden = !email;
   if (email) {
     emailLink.href = `mailto:${email}`;
     emailLink.textContent = email;
@@ -84,18 +86,26 @@ function renderContact(context) {
     phoneLink.href = `tel:${phone.replace(/[^\d+*#;,.-]/g, '')}`;
     phoneLink.textContent = phone;
   }
-  const map = document.querySelector('[data-contact-map]');
-  const mapUrl = safeExternalUrl(config.mapEmbedUrl ?? '') || (localized(config.address)
-    ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(localized(config.address))}` : '');
-  map.hidden = !mapUrl;
-  if (mapUrl) map.href = mapUrl;
+  const mapFrame = document.querySelector('[data-contact-map]');
+  const mapContainer = document.querySelector('[data-contact-map-container]');
+  const configuredMapUrl = safeExternalUrl(config.mapEmbedUrl ?? '');
+  const mapFrameUrl = configuredMapUrl;
+  mapContainer.hidden = !mapFrameUrl;
+  mapFrame.hidden = !mapFrameUrl;
+  if (mapFrameUrl) {
+    mapFrame.src = mapFrameUrl;
+  } else {
+    mapFrame.removeAttribute('src');
+  }
 
   const socials = document.querySelector('[data-contact-socials]');
   socials.replaceChildren();
   networks.forEach((network) => {
     const url = safeExternalUrl(context.siteConfig.social?.[network] ?? '');
     if (!url) return;
-    const link = element('a', 'contact-social-link', t(`ui.social_labels.${network}`));
+    const link = element('a', `site-social__link site-social__link--${network}`);
+    link.setAttribute('aria-label', t(`ui.social_labels.${network}`));
+    link.innerHTML = socialIconMarkup(network);
     link.href = url;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
