@@ -13,7 +13,7 @@ const pageLinks = [
   { page: 'vision', file: 'vision.html', key: 'vision' },
   { page: 'news', file: 'news.html', key: 'news' },
   { page: 'recruits', file: 'recruits.html', key: 'recruits' },
-  { page: 'subaru', file: 'subaru.html', key: 'subaru' },
+  { page: 'partners', file: 'partners.html', key: 'partners' },
   { page: 'contact', file: 'contact.html', key: 'contact' }
 ];
 
@@ -122,7 +122,7 @@ function headerMarkup(currentPage, currentLanguage) {
 function socialIconMarkup(network) {
   const icons = {
     facebook: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 21v-8h3l.5-3H14V8.1c0-.9.3-1.6 1.7-1.6h1.9V3.8c-.3 0-1.4-.1-2.7-.1-2.7 0-4.6 1.6-4.6 4.7V10H7.5v3h2.8v8H14Z" /></svg>',
-    youtube: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9A28 28 0 0 0 2 12a28 28 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9A28 28 0 0 0 22 12a28 28 0 0 0-.4-4.8ZM10 15.2V8.8l5.5 3.2-5.5 3.2Z" /></svg>',
+    youtube: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4" /><path class="site-social__youtube-play" d="m10 8.5 6 3.5-6 3.5z" /></svg>',
     linkedin: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.2 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3.5 9h3.4v11.5H3.5V9Zm5.5 0h3.3v1.6h.1a3.6 3.6 0 0 1 3.3-1.8c3.5 0 4.2 2.3 4.2 5.3v6.4h-3.5v-5.7c0-1.4 0-3.2-2-3.2s-2.2 1.5-2.2 3.1v5.8H9V9Z" /></svg>',
     instagram: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.7" cy="6.6" r=".8" class="site-social__solid-dot" /></svg>',
     zalo: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5h16v11H9l-5 3V5.5Zm3.1 3.1 4.4 5.1H7.3v1.7h6.5v-1.5L9.4 8.8h4.2V7.1H7.1v1.5Zm7.5.2h1.7v6.6h-1.7V8.8Zm.8-2.7a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z" /></svg>'
@@ -203,7 +203,7 @@ export function initializeContactButtonIcons() {
 }
 
 function footerMarkup(siteConfig, content) {
-  const mainPageLinks = ['index', 'about', 'achievements', 'vision', 'news', 'recruits', 'subaru', 'contact'];
+  const mainPageLinks = ['index', 'about', 'achievements', 'vision', 'news', 'recruits', 'partners', 'contact'];
   const whyAndServiceLinks = [
     'why_bpo',
     'services',
@@ -226,7 +226,7 @@ function footerMarkup(siteConfig, content) {
   ));
   const socials = configuredSocialNetworks.map((network) => `
     <li data-show-if="social.${network}">
-      <a class="site-social__link" data-config="social.${network}" data-i18n-attr="aria-label:ui.social_labels.${network}" target="_blank" rel="noopener noreferrer">
+      <a class="site-social__link site-social__link--${network}" data-config="social.${network}" data-i18n-attr="aria-label:ui.social_labels.${network}" target="_blank" rel="noopener noreferrer">
         ${socialIconMarkup(network)}
       </a>
     </li>`).join('');
@@ -281,7 +281,10 @@ function footerMarkup(siteConfig, content) {
           ${quickLinks}
         </nav>
         <div class="site-footer__end">
-          <a class="site-footer__parent-link" data-config="parentCompanySite" data-i18n="ui.parent_site" target="_blank" rel="noopener noreferrer"></a>
+          <a class="site-footer__parent-link" data-config="parentCompanySite" target="_blank" rel="noopener noreferrer">
+            <img class="site-footer__parent-logo" data-img="brycen_japan_logo" alt="">
+            <strong data-i18n="ui.parent_site"></strong>
+          </a>
           <p class="site-footer__copyright" data-i18n="ui.copyright"></p>
         </div>
       </div>

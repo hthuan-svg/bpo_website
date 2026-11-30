@@ -15,11 +15,11 @@ Order: Hero → Stats → Services (+ showcase marquee) → Commitments + Certif
 2. **Stats**: 4 cards from `home.stats[]` — image (`stats[i].image`, 8:5) on top, count-up number, label; footnote `home.stats_note`.
 3. **Services** ("Our services"): show the same three service cards as `services.html`, using the shared service titles, leads, images, links, and statuses (Creation = Open, Collection = Open, Data Engineering = Coming soon). Below the cards the **showcase marquee** from registered `home_showcase_*` image slots.
 4. **Commitments** (`home.commitments`) then **Certifications** (top-level `certifications.items[]`, title `home.certifications_title`): 2 portrait certificate cards (larger 16rem image frame + code + name): **ISO 9001:2015** and **ISO/IEC 27001:2013** (text editable in content; see open questions about the 27001 edition).
-5. **Partners**: title/lead from `home.partners`; ONLY the SUBARU logo (slot `subaru_logo`, on a white pill), linking to `subaru.html`, with caption `ui.partner_main`. No other customer logos or names anywhere on Home. Remove old "customers" code/CSS.
+5. **Partners**: title/lead from `home.partners`; ONLY the SUBARU logo (slot `subaru_logo`, on a white pill), linking to `partners.html`, with caption `ui.partner_main`. No other customer logos or names anywhere on Home. Remove old "customers" code/CSS.
 6. Latest news (3 newest from `news.json`); final CTA (`home.cta`).
 
-## Subaru (`subaru.html`)
-Breadcrumb Home › Partners › SUBARU. Sections: (1) Hero: `subaru_hero` with dark overlay, eyebrow `subaru.hero.eyebrow`, title, subtitle, logo. (2) **Subaru introduction** (`subaru.intro`): two blocks **History** and **Global position**, each image-left/text-right with its slot (`subaru_intro_history`, `subaru_intro_global`); show `global.source` in small text. (3) **Core technology** (`subaru.tech`): four technology cards for SGP, BOXER Engine, Symmetrical AWD, and EyeSight. EyeSight receives the featured wide treatment, green partnership badge, translated collaboration sentence, and a visible framed image placeholder using `partnership_image`. Subaru is a header tab. CTA → contact. SUBARU is the only named partner on the site.
+## Partners (`partners.html`)
+The header navigation and footer link are labelled Partners. Place the partner tab row directly below the site header and above the existing partner content, currently with the SUBARU tab from `partners.tabs.subaru`; add future partners as tabs without changing the existing content layout. The selected tab is marked `aria-current="page"`. Preserve the existing Subaru sections: breadcrumb Home › Partners › SUBARU; (1) Hero: `subaru_hero` with dark overlay, eyebrow `subaru.hero.eyebrow`, title, subtitle, logo. (2) **Subaru introduction** (`subaru.intro`): two blocks **History** and **Global position**, each image-left/text-right with its slot (`subaru_intro_history`, `subaru_intro_global`); show `global.source` in small text. (3) **Core technology** (`subaru.tech`): four technology cards for SGP, BOXER Engine, Symmetrical AWD, and EyeSight. EyeSight receives the featured wide treatment, green partnership badge, translated collaboration sentence, and a visible framed image placeholder using `partnership_image`. CTA → contact. SUBARU is the only named partner on the site. `subaru.html` remains a compatibility redirect to `partners.html`.
 
 ## About (`about.html`)
 1. Intro (`about.intro`).
@@ -40,7 +40,7 @@ Sections in that same order:
 3. End with the shared Contact CTA (`home.cta`) spanning the full page width, with space above it after the main content.
 
 ## Services › AI Training Data Collection (`services-collection.html`)
-Intentionally empty "coming soon" page: status chip, lead, message, 3 placeholder gallery frames (`services.collection.gallery`), and the shared Contact CTA (`home.cta`). Do not add technical content.
+Open service page with a lead and description, without a status chip. Explain that vehicle dashcam and 3D data support autonomous-driving AI development, and indoor/outdoor everyday activity data supports recognition models tailored to specific needs. Keep the 3 placeholder gallery frames (`services.collection.gallery`) with localized captions and the shared Contact CTA (`home.cta`). Do not add unsupported process or device details.
 
 ## Services › Data Engineering (`services-data-engineering.html`)
 Intentionally empty "coming soon" page matching the Collection page: status chip, lead, message, 3 placeholder gallery frames (`services.data_engineering.gallery`), and the shared Contact CTA (`home.cta`). Do not add technical content.
@@ -57,7 +57,7 @@ Recruitment moved to the **Recruitment** page; remove every link to `why_bpo.htm
 
 ## Achievements (`achievements.html`)
 1. **Achievements**: huge "#1" + `awards.headline_text` ("No.1 in Japan") + ONE image slot `awards.image` + the 5-years text and source (rest unchanged). No row of four badges.
-2. **Projects**: big "235" + `projects.text` + 3 illustrative image slots (`projects.images`) — **no customer logos** (SUBARU in the text links to `subaru.html`). **Customer satisfaction** block (`projects.satisfaction`: image + title + text): customers always rate highly and keep coming back. End with the shared Contact CTA.
+2. **Projects**: big "235" + `projects.text` + 3 illustrative image slots (`projects.images`) — **no customer logos** (SUBARU in the text links to `partners.html`). **Customer satisfaction** block (`projects.satisfaction`: image + title + text): customers always rate highly and keep coming back. End with the shared Contact CTA.
 
 ## Vision (`vision.html`)
 1. **Direction** (`vision.direction`): text + image slot `vision.direction.image`.

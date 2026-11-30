@@ -1088,6 +1088,17 @@
         "ja": "BRYCEN VIETNAMロゴ（暗背景用）"
       }
     },
+    "brycen_japan_logo": {
+      "src": "assets/images/common/brycen_japan_logo.png",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "vi": "Logo BRYCEN Nhật Bản",
+        "en": "BRYCEN Japan logo",
+        "ja": "ブライセン日本ロゴ"
+      },
+      "placeholder": false
+    },
     "company_logo_mark_on_dark": {
       "src": "assets/images/common/company_logo_mark_on_dark.png",
       "alt": {

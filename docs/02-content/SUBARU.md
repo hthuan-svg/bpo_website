@@ -1,7 +1,7 @@
-# Subaru Strategic Partner Page
+# Subaru Partner Tab
 
 Page:
-`subaru.html`
+`partners.html` (tab label: SUBARU). The previous `subaru.html` route redirects to this page.
 
 ## Sections
 

@@ -29,6 +29,10 @@
   --flag-usa-blue: #3C3B6E;
   --flag-japan-red: #BC002D;
 
+  /* Social network brand colors */
+  --social-facebook: #0866FF;
+  --social-youtube: #FF0000;
+
   /* semantic */
   --bg-dark: var(--black-900);
   --bg-dark-2: var(--charcoal-800);

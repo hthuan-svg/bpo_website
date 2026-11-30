@@ -23,7 +23,7 @@
       },
       "services-collection": {
         "title": "AIデータ収集 | BRYCEN VIETNAM BPO",
-        "description": "AI学習向けLiDARデータおよびドライブレコーダーデータの収集をご紹介します。"
+        "description": "自動運転AIの開発に向けた車載ドライブレコーダー映像と3Dデータ、およびニーズに合わせた認識AIモデルのための屋内外の日常活動データを収集します。"
       },
       "services-data-engineering": {
         "title": "データエンジニアリング | BRYCEN VIETNAM BPO",
@@ -48,6 +48,10 @@
       "contact": {
         "title": "お問い合わせ | BRYCEN VIETNAM BPO",
         "description": "AI学習データサービスについて、BRYCEN VIETNAM BPOへお問い合わせください。"
+      },
+      "partners": {
+        "title": "パートナー | BRYCEN VIETNAM BPO",
+        "description": "BRYCEN VIETNAM BPOのパートナーをご紹介します。現在、SUBARUを掲載しています。"
       }
     }
   },
@@ -70,7 +74,7 @@
       "news": "ニュース",
       "contact": "お問い合わせ",
       "recruits": "採用情報",
-      "subaru": "SUBARU"
+      "partners": "パートナー"
     },
     "read_more": "詳しく見る",
     "show_more": "もっと見る",
@@ -174,9 +178,9 @@
       {
         "link": "services-collection.html",
         "image": "home_service_collection",
-        "coming_soon": true,
+        "coming_soon": false,
         "title": "AI学習データ収集",
-        "text": "コンテンツは準備中です。"
+        "text": "自動運転AIの開発に向けた車載ドライブレコーダー映像と3Dデータ、およびニーズに合わせた認識AIモデルのための屋内外の日常活動データを収集します。"
       }
     ],
     "commitments_title": "私たちの約束",
@@ -240,7 +244,7 @@
       "main": {
         "name": "SUBARU",
         "logo": "subaru_logo",
-        "link": "subaru.html",
+        "link": "partners.html",
         "text": "SUBARUと、BPO BRYCEN VIETNAMが協業したEyeSight技術についてご紹介します。"
       }
     }
@@ -562,21 +566,22 @@
     },
     "collection": {
       "title": "AI学習データ収集",
-      "lead": "コンテンツは準備中です。",
-      "status": "準備中",
-      "message": "AI学習データ収集サービスの情報を準備中です。後日あらためてご確認いただくか、直接お問い合わせください。",
+      "lead": "自動運転AIの開発に向けて車載ドライブレコーダー映像と3Dデータを収集し、ニーズに合わせた認識AIモデルのために屋内外の日常活動データも収集します。",
+      "status": "受付中",
+      "show_status": false,
+      "message": "車載ドライブレコーダー映像と3Dデータを、自動運転AIシステムの開発に活用します。また、屋内外の日常活動データを収集し、ニーズに合わせた認識AIモデルの開発に活用します。",
       "gallery": [
         {
           "image": "services_collection_01",
-          "caption": ""
+          "caption": "自動運転AIシステムの開発に向けた車載ドライブレコーダー映像と3Dデータ。"
         },
         {
           "image": "services_collection_02",
-          "caption": ""
+          "caption": "ニーズに合わせた認識AIモデルの開発に向けた屋内の日常活動データ。"
         },
         {
           "image": "services_collection_03",
-          "caption": ""
+          "caption": "ニーズに合わせた認識AIモデルの開発に向けた屋外の日常活動データ。"
         }
       ]
     },
@@ -1002,6 +1007,11 @@
         "image": "common_iso_27001"
       }
     ]
+  },
+  "partners": {
+    "tabs": {
+      "subaru": "SUBARU"
+    }
   },
   "subaru": {
     "page_title": "SUBARU",

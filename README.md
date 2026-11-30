@@ -18,8 +18,8 @@ Trang web giới thiệu bộ phận **BPO (Business Process Outsourcing)** củ
 | Tầm nhìn | `vision.html` | Growth timeline: Nhật Bản + Đông Nam Á → Mỹ → EU |
 | Tin tức | `news.html` | Dữ liệu `content/news.json` |
 | Tuyển dụng | `recruits.html` | Dữ liệu `content/recruits.json`, trạng thái Đang mở / Đã đóng |
+| Partners | `partners.html` | Trang Partners; SUBARU là tab nội dung đầu tiên |
 | Liên hệ | `contact.html` | Biểu mẫu + chính sách thông tin cá nhân + thông tin công ty |
-| SUBARU | `subaru.html` | Mở bằng cách bấm logo SUBARU (không nằm trong menu) |
 
 ## Cấu trúc thư mục
 ```

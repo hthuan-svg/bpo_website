@@ -58,7 +58,19 @@
 - [x] Make the AI Training Data Creation Contact section full page width with space above it
 - [x] Keep the Home hero secondary button text white on hover
 - [x] Increase the Home certification image frame to 16rem
+- [x] Footer: keep contact details on one line without wrapping
+- [x] Footer: move Quick Links to the middle and Contact to the right column
+- [x] Footer: align Quick Links and Contact on the same top row
+- [x] Footer: add a BRYCEN Japan logo slot and bold the parent-site text
+- [x] Footer: resize the BRYCEN Japan logo frame to match its square image
+- [x] Footer: place the BRYCEN Japan logo above its bold link text and enlarge it
+- [x] Footer: use Facebook and YouTube brand colors for their social icons
+- [x] Create the Partners page route with a SUBARU tab and keep the Subaru content layout
+- [x] Place the Partners tab bar directly below the site header
 - [x] Match Why BRYCEN BPO information security certificates to Home's Certifications layout
+- [x] Add AI Training Data Collection content in all languages and change its status to Open
+- [x] Hide the Open status badge on the AI Training Data Collection page
+- [x] Include 3D data in the AI Training Data Collection copy
 
 ## Đang làm — Revision 3 (cập nhật & tinh chỉnh theo từng trang)
 Chạy theo thứ tự. Mỗi bước: chat mới → kiểm tra Definition of done → `git commit`.

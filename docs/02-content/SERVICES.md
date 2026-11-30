@@ -47,6 +47,6 @@ Add image slot.
 
 ## AI Training Data Collection
 
-The original source is insufficient for detailed process/device/scope claims.
+Approved content: vehicle dashcam and 3D data are collected to support autonomous-driving AI development. Everyday activity data from indoors and outdoors supports AI recognition models tailored to specific needs.
 
-Use approved content or placeholders only.
+Do not add unsupported process or device details. Keep the three registered gallery image slots as placeholders until images are supplied.

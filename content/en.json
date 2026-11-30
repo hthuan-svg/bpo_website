@@ -23,7 +23,7 @@
       },
       "services-collection": {
         "title": "AI Data Collection | BRYCEN VIETNAM BPO",
-        "description": "Learn about LiDAR and dashcam data collection for AI training."
+        "description": "We collect vehicle dashcam and 3D data for autonomous-driving AI development, as well as indoor and outdoor activity data for needs-based recognition models."
       },
       "services-data-engineering": {
         "title": "Data Engineering | BRYCEN VIETNAM BPO",
@@ -48,6 +48,10 @@
       "contact": {
         "title": "Contact | BRYCEN VIETNAM BPO",
         "description": "Contact BRYCEN VIETNAM BPO to discuss AI training data services."
+      },
+      "partners": {
+        "title": "Partners | BRYCEN VIETNAM BPO",
+        "description": "Learn about BRYCEN VIETNAM BPO's partners, currently featuring SUBARU."
       }
     }
   },
@@ -70,7 +74,7 @@
       "news": "News",
       "contact": "Contact",
       "recruits": "Recruitment",
-      "subaru": "SUBARU"
+      "partners": "Partners"
     },
     "read_more": "Read more",
     "show_more": "Show more",
@@ -174,9 +178,9 @@
       {
         "link": "services-collection.html",
         "image": "home_service_collection",
-        "coming_soon": true,
+        "coming_soon": false,
         "title": "AI Training Data Collection",
-        "text": "Content coming soon."
+        "text": "We collect vehicle dashcam and 3D data for autonomous-driving AI development, as well as indoor and outdoor activity data for needs-based recognition models."
       }
     ],
     "commitments_title": "Our commitments",
@@ -240,7 +244,7 @@
       "main": {
         "name": "SUBARU",
         "logo": "subaru_logo",
-        "link": "subaru.html",
+        "link": "partners.html",
         "text": "Learn about SUBARU and the EyeSight technology BPO BRYCEN VIETNAM collaborated on."
       }
     }
@@ -562,21 +566,22 @@
     },
     "collection": {
       "title": "AI Training Data Collection",
-      "lead": "Content is being prepared.",
-      "status": "Coming soon",
-      "message": "We are finalizing information about our AI training data collection service. Please check back soon or contact us for a direct consultation.",
+      "lead": "Vehicle dashcam and 3D data support autonomous-driving AI development, alongside everyday activity data for needs-based recognition models.",
+      "status": "Open",
+      "show_status": false,
+      "message": "Vehicle dashcam and 3D data are collected to support the development of autonomous-driving AI systems. We also collect data about everyday activities indoors and outdoors to develop AI recognition models tailored to specific needs.",
       "gallery": [
         {
           "image": "services_collection_01",
-          "caption": ""
+          "caption": "Vehicle dashcam and 3D data for developing autonomous-driving AI systems."
         },
         {
           "image": "services_collection_02",
-          "caption": ""
+          "caption": "Indoor everyday activity data for needs-based AI recognition models."
         },
         {
           "image": "services_collection_03",
-          "caption": ""
+          "caption": "Outdoor everyday activity data for needs-based AI recognition models."
         }
       ]
     },
@@ -1002,6 +1007,11 @@
         "image": "common_iso_27001"
       }
     ]
+  },
+  "partners": {
+    "tabs": {
+      "subaru": "SUBARU"
+    }
   },
   "subaru": {
     "page_title": "SUBARU",

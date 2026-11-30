@@ -21,12 +21,12 @@
     "height": 600
   },
   "contact": {
-    "email": "bpovn_ldr@brycen.com.vn",
+    "email": "bpovn_leader@brycen.com.vn",
     "phone": "+84-397-7170722",
     "address": {
-      "vi": "25 Nguyễn Văn Cừ, Huế, Việt Nam",
-      "en": "25 Nguyen Van Cu, Hue, Viet Nam",
-      "ja": "25 Nguyen Van Cu, Hue, Viet Nam"
+      "vi": "25 Nguyễn Văn Cừ, phường Thuận Hóa, Huế, Việt Nam",
+      "en": "25 Nguyen Van Cu street, Thuận Hóa ward, Huế, Việt Nam",
+      "ja": "25 Nguyen Van Cu street, Thuận Hóa ward, Huế, Việt Nam"
     },
     "mapEmbedUrl": "",
     "formUrl": "",

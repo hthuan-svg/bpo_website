@@ -316,6 +316,12 @@ body[data-page="recruits"] .is-placeholder {
   padding-block: clamp(3.5rem, 8vw, var(--space-7));
 }
 
+.partners-page-tabs {
+  padding-block: var(--space-2);
+  border-bottom: 1px solid var(--line-dark);
+  background: var(--bg-dark);
+}
+
 .service-page-navigation {
   display: grid;
   min-width: 0;
@@ -2408,12 +2414,12 @@ body[data-page^="services"] .is-placeholder {
   white-space: nowrap;
 }
 
-body[data-page="subaru"] .is-placeholder {
+body[data-page="partners"] .is-placeholder {
   border: 0;
   background: transparent;
 }
 
-body[data-page="subaru"] .is-placeholder::after {
+body[data-page="partners"] .is-placeholder::after {
   display: none;
 }
 

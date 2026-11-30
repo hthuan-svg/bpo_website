@@ -245,7 +245,7 @@ export function renderPage(context, root = document) {
     if (!match) {
       return;
     }
-    const href = 'subaru.html';
+    const href = 'partners.html';
     const before = text.slice(0, match.index);
     const after = text.slice(match.index + match[0].length);
     const link = document.createElement('a');

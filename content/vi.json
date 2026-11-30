@@ -23,7 +23,7 @@
       },
       "services-collection": {
         "title": "Thu thập dữ liệu AI | BRYCEN VIETNAM BPO",
-        "description": "Tìm hiểu dịch vụ thu thập dữ liệu LiDAR và camera hành trình phục vụ huấn luyện AI."
+        "description": "Thu thập dữ liệu camera hành trình trên xe và dữ liệu 3D để phát triển AI tự lái, cùng dữ liệu hoạt động trong nhà và ngoài đường cho các mô hình nhận biết theo nhu cầu."
       },
       "services-data-engineering": {
         "title": "Data Engineering | BRYCEN VIETNAM BPO",
@@ -48,6 +48,10 @@
       "contact": {
         "title": "Liên hệ | BRYCEN VIETNAM BPO",
         "description": "Liên hệ bộ phận BPO BRYCEN VIETNAM để trao đổi về dịch vụ dữ liệu cho AI."
+      },
+      "partners": {
+        "title": "Đối tác | BRYCEN VIETNAM BPO",
+        "description": "Tìm hiểu các đối tác của BRYCEN VIETNAM BPO, hiện có SUBARU."
       }
     }
   },
@@ -70,7 +74,7 @@
       "news": "Tin tức",
       "contact": "Liên hệ",
       "recruits": "Tuyển dụng",
-      "subaru": "SUBARU"
+      "partners": "Đối tác"
     },
     "read_more": "Xem thêm",
     "show_more": "Hiển thị thêm",
@@ -174,9 +178,9 @@
       {
         "link": "services-collection.html",
         "image": "home_service_collection",
-        "coming_soon": true,
+        "coming_soon": false,
         "title": "Thu thập dữ liệu học cho AI",
-        "text": "Nội dung đang được cập nhật."
+        "text": "Thu thập dữ liệu camera hành trình trên xe và dữ liệu 3D để phát triển AI tự lái, cùng dữ liệu hoạt động trong nhà và ngoài đường cho các mô hình nhận biết theo nhu cầu."
       }
     ],
     "commitments_title": "Cam kết của chúng tôi",
@@ -240,7 +244,7 @@
       "main": {
         "name": "SUBARU",
         "logo": "subaru_logo",
-        "link": "subaru.html",
+        "link": "partners.html",
         "text": "Tìm hiểu về SUBARU và công nghệ EyeSight mà BPO BRYCEN VIETNAM đã hợp tác xây dựng."
       }
     }
@@ -562,21 +566,22 @@
     },
     "collection": {
       "title": "Thu thập dữ liệu học cho AI",
-      "lead": "Nội dung đang được cập nhật.",
-      "status": "Đang cập nhật",
-      "message": "Chúng tôi đang hoàn thiện thông tin về dịch vụ thu thập dữ liệu học cho AI. Vui lòng quay lại sau hoặc liên hệ để được tư vấn trực tiếp.",
+      "lead": "Dữ liệu camera hành trình trên xe và dữ liệu 3D phục vụ phát triển AI tự lái, cùng dữ liệu sinh hoạt hằng ngày phục vụ các mô hình nhận biết theo nhu cầu.",
+      "status": "Đang mở",
+      "show_status": false,
+      "message": "Dữ liệu camera hành trình trên xe và dữ liệu 3D được thu thập để hỗ trợ phát triển hệ thống AI tự lái. Dữ liệu về hoạt động thường ngày trong nhà và ngoài đường được thu thập để phát triển mô hình AI nhận biết theo nhu cầu.",
       "gallery": [
         {
           "image": "services_collection_01",
-          "caption": ""
+          "caption": "Dữ liệu camera hành trình trên xe và dữ liệu 3D phục vụ phát triển hệ thống AI tự lái."
         },
         {
           "image": "services_collection_02",
-          "caption": ""
+          "caption": "Dữ liệu hoạt động thường ngày trong nhà phục vụ phát triển mô hình AI nhận biết theo nhu cầu."
         },
         {
           "image": "services_collection_03",
-          "caption": ""
+          "caption": "Dữ liệu hoạt động thường ngày ngoài đường phục vụ phát triển mô hình AI nhận biết theo nhu cầu."
         }
       ]
     },
@@ -1002,6 +1007,11 @@
         "image": "common_iso_27001"
       }
     ]
+  },
+  "partners": {
+    "tabs": {
+      "subaru": "SUBARU"
+    }
   },
   "subaru": {
     "page_title": "SUBARU",

@@ -15,7 +15,7 @@
 | `news.html` | News |
 | `contact.html` | Contact |
 | `careers.html` | Recruitment |
-| `subaru.html` | Strategic partner: Subaru |
+| `partners.html` | Partners page; current tab: Subaru |
 
 ## Shared layers
 

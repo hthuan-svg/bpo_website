@@ -3,12 +3,13 @@
 **Quy tắc:** tên slot = tên file (không tính đuôi) = `<trang>_<mục>_<mã>`; file nằm ở `assets/images/<trang>/`. Muốn thay ảnh: **ghi đè file cùng tên** (cùng đuôi). Ảnh giữ chỗ có khung nét đứt – sau khi thay, đặt `"placeholder": false` trong `content/images.json`.
 Ảnh đã bỏ khỏi web nằm ở `assets/images/_unused/` (không dùng).
 
-## `common/`  (9 ảnh)
+## `common/`  (10 ảnh)
 
 | Slot | File | Dùng ở đâu | Kích thước | Ghi chú |
 |---|---|---|---|---|
 | `background_soft` | `common/background_soft.png` | Nền sóng mềm | 944×541 |  |
 | `browser_logo` | `common/browser_logo.png` | Biểu tượng tab trình duyệt (kèm browser_logo_32/180, favicon.ico) | 512×512 |  |
+| `brycen_japan_logo` | `common/brycen_japan_logo.png` | Logo BRYCEN Nhật Bản trong liên kết footer | 900×900 |  |
 | `common_iso_27001` | `common/common_iso_27001.jpg` | Chứng nhận ISO/IEC 27001 (Trang chủ + Dịch vụ) | 600×800 | **Ảnh giữ chỗ** |
 | `common_iso_9001` | `common/common_iso_9001.jpg` | Chứng nhận ISO 9001:2015 (Trang chủ + Dịch vụ) | 600×800 | **Ảnh giữ chỗ** |
 | `company_logo` | `common/company_logo.png` | Header/footer trên nền sáng | 313×99 |  |
@@ -171,7 +172,7 @@
 | `subaru_hero` | `subaru/subaru_hero.jpg` | Subaru – hero | 1920×800 | **Ảnh giữ chỗ** |
 | `subaru_intro_global` | `subaru/subaru_intro_global.jpg` | Subaru – Vị thế toàn cầu | 1200×800 | **Ảnh giữ chỗ** |
 | `subaru_intro_history` | `subaru/subaru_intro_history.jpg` | Subaru – Lịch sử hình thành | 1200×800 | **Ảnh giữ chỗ** |
-| `subaru_logo` | `subaru/subaru_logo.png` | Logo SUBARU (Trang chủ → liên kết subaru.html) | 1200×324 |  |
+| `subaru_logo` | `subaru/subaru_logo.png` | Logo SUBARU (Trang chủ → tab SUBARU trong partners.html) | 1200×324 |  |
 | `subaru_tech_boxer` | `subaru/subaru_tech_boxer.jpg` | Subaru – Động cơ Boxer | 1200×800 | **Ảnh giữ chỗ** |
 | `subaru_tech_eyesight` | `subaru/subaru_tech_eyesight.jpg` | Subaru – EyeSight | 1200×800 | **Ảnh giữ chỗ** |
 | `subaru_tech_sawd` | `subaru/subaru_tech_sawd.jpg` | Subaru – S-AWD | 1200×800 | **Ảnh giữ chỗ** |

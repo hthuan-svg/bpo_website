@@ -478,7 +478,7 @@ function createCollectionItem(context, item) {
   return article;
 }
 
-function renderComingSoonService(context, main, contentKey) {
+function renderServiceLanding(context, main, contentKey) {
   const content = context.t(contentKey);
   const section = createElement('section', 'service-collection section-shell');
   const container = createElement('div', 'page-container');
@@ -488,11 +488,12 @@ function renderComingSoonService(context, main, contentKey) {
     `${contentKey}.title`,
     `${contentKey}.lead`
   );
-  const status = createElement('span', 'service-collection__status', content.status);
-  heading.append(status);
+  if (content?.show_status !== false && typeof content?.status === 'string' && content.status.trim()) {
+    heading.append(createElement('span', 'service-collection__status', content.status));
+  }
   container.append(heading);
 
-  const message = createElement('p', 'service-collection__message', context.t('services.collection.message'));
+  const message = createElement('p', 'service-collection__message', context.t(`${contentKey}.message`));
   container.append(message);
 
   const gallery = createElement('div', 'service-collection__gallery');
@@ -532,8 +533,8 @@ export function renderServices(context) {
   } else if (page === 'services-annotation') {
     renderAnnotation(context, main);
   } else if (page === 'services-data-engineering') {
-    renderComingSoonService(context, main, 'services.data_engineering');
+    renderServiceLanding(context, main, 'services.data_engineering');
   } else {
-    renderComingSoonService(context, main, 'services.collection');
+    renderServiceLanding(context, main, 'services.collection');
   }
 }

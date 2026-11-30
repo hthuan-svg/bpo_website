@@ -58,6 +58,6 @@ Focus:
 `SUBARU`
 
 Link to:
-`subaru.html`
+`partners.html` (tab SUBARU)
 
 Do not add unsupported partnership metrics.
