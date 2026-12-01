@@ -370,14 +370,17 @@
       },
       "highlights": [
         {
+          "image": "services_annotation_hero_01",
           "title": "3D & 2D",
           "text": "Đám mây điểm LiDAR, ảnh camera và ảnh vệ tinh"
         },
         {
+          "image": "services_annotation_hero_02",
           "title": "Kiểm tra 5 lớp",
           "text": "Từ người làm đến duyệt tổng lần cuối"
         },
         {
+          "image": "services_annotation_hero_03",
           "title": "550 nhân sự · 235+ dự án",
           "text": "Quy mô lớn, đúng hạn, khách hàng hài lòng"
         }
@@ -463,6 +466,18 @@
               ]
             },
             {
+              "id": "polyline",
+              "name": "POLYLINE",
+              "images": [],
+              "title": "Polyline – Chú thích làn đường",
+              "summary": "Vẽ các đường nối liên tiếp theo vạch kẻ và ranh giới làn đường trên ảnh để tạo dữ liệu phục vụ AI nhận diện làn.",
+              "points": [
+                "Chú thích vạch phân làn và mép làn đường trên ảnh",
+                "Nối các điểm liên tiếp để bám theo hình dạng và hướng của làn",
+                "Hỗ trợ huấn luyện AI nhận diện làn đường"
+              ]
+            },
+            {
               "id": "keypoint",
               "name": "KEYPOINT",
               "images": [
@@ -498,18 +513,22 @@
         "title": "Dữ liệu sau khi gán nhãn dùng để làm gì?",
         "items": [
           {
+            "image": "services_annotation_usecase_01",
             "title": "Xe tự lái & hỗ trợ lái",
             "text": "Giúp xe nhận biết xe khác, người đi bộ, làn đường và vùng có thể di chuyển."
           },
           {
+            "image": "services_annotation_usecase_02",
             "title": "Bản đồ & viễn thám",
             "text": "Ảnh vệ tinh và đám mây điểm phục vụ lập bản đồ và theo dõi công trình."
           },
           {
+            "image": "services_annotation_usecase_03",
             "title": "Robot & thành phố thông minh",
             "text": "Nhận biết vật thể và không gian cho robot và camera giao thông."
           },
           {
+            "image": "services_annotation_usecase_04",
             "title": "Phân tích chuyển động",
             "text": "Điểm đặc trưng cơ thể giúp ước lượng tư thế và chuyển động."
           }
@@ -549,6 +568,12 @@
           "services_2d_bbox_strip_02",
           "services_2d_bbox_strip_03",
           "services_2d_bbox_strip_04"
+        ],
+        "polyline": [
+          "services_2d_polyline_strip_01",
+          "services_2d_polyline_strip_02",
+          "services_2d_polyline_strip_03",
+          "services_2d_polyline_strip_04"
         ],
         "keypoint": [
           "services_2d_keypoint_strip_01",

@@ -242,86 +242,6 @@ function createAnnotationRow(context, modality, type, index) {
   return row;
 }
 
-function createAnnotationSideNav(context, content) {
-  const nav = createElement('nav', 'annotation-side-nav');
-  nav.setAttribute('aria-label', context.t('ui.on_this_page'));
-  const title = createElement('p', 'annotation-side-nav__title', context.t('ui.on_this_page'));
-  const list = createElement('ul', 'annotation-side-nav__list');
-  const order = Array.isArray(content?.order) && content.order.length ? content.order : ['usecases', 'modalities'];
-
-  order.forEach((id) => {
-    const label = context.t(`services.annotation.tabs.${id}`);
-    if (!label) {
-      return;
-    }
-
-    const item = createElement('li', 'annotation-side-nav__item');
-    const link = createElement('a', 'annotation-side-nav__link', label);
-    link.href = `#${id}`;
-    link.dataset.annotationNav = id;
-    item.append(link);
-    list.append(item);
-  });
-
-  nav.append(title, list);
-  return nav;
-}
-
-function activateAnnotationSideNav(targetId) {
-  const links = document.querySelectorAll('.annotation-side-nav__link');
-  links.forEach((link) => {
-    const isActive = link.dataset.annotationNav === targetId;
-    link.classList.toggle('is-active', isActive);
-    link.setAttribute('aria-current', isActive ? 'true' : 'false');
-  });
-}
-
-function bindAnnotationSideNav() {
-  const links = document.querySelectorAll('.annotation-side-nav__link');
-  const sections = document.querySelectorAll('[data-annotation-section]');
-  if (!links.length || !sections.length) {
-    return;
-  }
-
-  const scrollToSection = (id) => {
-    const section = document.getElementById(id);
-    if (!section) {
-      return;
-    }
-    const header = document.querySelector('.site-header');
-    const offset = (header?.offsetHeight ?? 72) + 16;
-    const top = section.getBoundingClientRect().top + window.scrollY - offset;
-    window.scrollTo({ top, behavior: 'smooth' });
-  };
-
-  links.forEach((link) => {
-    link.addEventListener('click', (event) => {
-      event.preventDefault();
-      const targetId = link.dataset.annotationNav;
-      if (!targetId) {
-        return;
-      }
-      activateAnnotationSideNav(targetId);
-      scrollToSection(targetId);
-    });
-  });
-
-  const observer = new IntersectionObserver((entries) => {
-    const visible = [...entries]
-      .filter((entry) => entry.isIntersecting)
-      .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-    if (!visible.length) {
-      return;
-    }
-    activateAnnotationSideNav(visible[0].target.id);
-  }, {
-    rootMargin: '-25% 0px -55% 0px',
-    threshold: [0.15, 0.3, 0.6]
-  });
-
-  sections.forEach((section) => observer.observe(section));
-}
-
 function createAnnotationModality(context, modality, index) {
   const section = createElement('section', 'annotation-modality section-shell');
   if (index === 1) {
@@ -366,11 +286,16 @@ function createAnnotationUsecases(context) {
   const usecases = context.t('services.annotation.usecases');
   (Array.isArray(usecases?.items) ? usecases.items : []).forEach((item) => {
     const card = createElement('article', 'annotation-usecase');
-    card.append(
-      createElement('span', 'annotation-usecase__index', '↗'),
+    const image = createImage(context, item.image, 'annotation-usecase__image');
+    const content = createElement('div', 'annotation-usecase__content');
+    if (image) {
+      card.append(image);
+    }
+    content.append(
       createElement('h3', 'annotation-usecase__title', item.title ?? ''),
       createElement('p', 'annotation-usecase__text', item.text ?? '')
     );
+    card.append(content);
     grid.append(card);
   });
   container.append(grid);
@@ -378,32 +303,87 @@ function createAnnotationUsecases(context) {
   return section;
 }
 
-function createAnnotationMarquee(context, slotNames) {
-  const strip = createElement('div', 'annotation-marquee');
-  const track = createElement('div', 'marquee__track');
-  const list = createElement('ul', 'marquee__list');
-
+function createAnnotationGallery(context, slotNames, galleryId) {
   const slots = Array.isArray(slotNames) ? slotNames : [];
   if (!slots.length) {
-    return strip;
+    return null;
   }
 
+  const gallery = createElement('div', 'annotation-gallery');
+  const labelText = String(context.t('ui.gallery') ?? '');
+  const label = createElement('p', 'annotation-gallery__label', labelText);
+  const viewport = createElement('div', 'annotation-gallery__viewport');
+  viewport.setAttribute('aria-live', 'polite');
+  viewport.setAttribute('aria-label', labelText);
+  viewport.setAttribute('tabindex', '0');
+  const controls = createElement('div', 'annotation-gallery__dots');
+  controls.setAttribute('role', 'group');
+  controls.setAttribute('aria-label', labelText);
+
+  const slides = [];
+  const buttons = [];
+
   slots.forEach((slotName) => {
-    const item = createElement('li', 'marquee__item');
-    const frame = createElement('figure', 'marquee__figure');
-    const image = createImage(context, slotName, 'marquee__image');
-    if (image) {
-      frame.append(image);
+    const slide = createElement('figure', 'annotation-gallery__slide');
+    const image = createImage(context, slotName, 'annotation-gallery__image');
+    if (!image) {
+      return;
     }
-    item.append(frame);
-    list.append(item);
+
+    if (image.classList.contains('is-placeholder')) {
+      slide.classList.add('is-placeholder');
+      slide.dataset.placeholderLabel = image.dataset.placeholderLabel;
+      image.classList.remove('is-placeholder');
+    }
+    slide.id = `${galleryId}-slide-${slides.length + 1}`;
+    slide.append(image);
+    slides.push(slide);
+
+    const button = createElement('button', 'annotation-gallery__dot');
+    button.type = 'button';
+    button.setAttribute('aria-label', `${labelText} ${slides.length}`);
+    button.setAttribute('aria-controls', slide.id);
+    button.setAttribute('aria-pressed', String(slides.length === 1));
+    buttons.push(button);
   });
 
-  track.append(list);
+  const selectSlide = (activeIndex) => {
+    buttons.forEach((button, index) => {
+      button.setAttribute('aria-pressed', String(index === activeIndex));
+    });
+  };
 
-  const label = createElement('p', 'annotation-marquee__label', context.t('ui.gallery'));
-  strip.append(label, track);
-  return strip;
+  buttons.forEach((button, activeIndex) => {
+    button.addEventListener('click', () => {
+      selectSlide(activeIndex);
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      slides[activeIndex].scrollIntoView({
+        behavior: reducedMotion ? 'auto' : 'smooth',
+        block: 'nearest',
+        inline: 'center'
+      });
+    });
+  });
+
+  viewport.addEventListener('scroll', () => {
+    const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+    let activeIndex = 0;
+    let closestDistance = Infinity;
+    slides.forEach((slide, index) => {
+      const slideCenter = slide.getBoundingClientRect().left + slide.clientWidth / 2;
+      const distance = Math.abs(slideCenter - viewportCenter);
+      if (distance < closestDistance) {
+        activeIndex = index;
+        closestDistance = distance;
+      }
+    });
+    selectSlide(activeIndex);
+  }, { passive: true });
+
+  viewport.append(...slides);
+  controls.append(...buttons);
+  gallery.append(label, viewport, controls);
+  return gallery;
 }
 
 function renderAnnotation(context, main) {
@@ -419,16 +399,21 @@ function renderAnnotation(context, main) {
   const highlights = createElement('ul', 'annotation-highlights');
   (Array.isArray(content?.highlights) ? content.highlights : []).forEach((item) => {
     const highlight = createElement('li', 'annotation-highlight');
-    highlight.append(
+    const image = createImage(context, item.image, 'annotation-highlight__image');
+    const copy = createElement('div', 'annotation-highlight__content');
+    if (image) {
+      highlight.append(image);
+    }
+    copy.append(
       createElement('strong', 'annotation-highlight__title', item.title ?? ''),
       createElement('span', 'annotation-highlight__text', item.text ?? '')
     );
+    highlight.append(copy);
     highlights.append(highlight);
   });
   heroContainer.append(highlights);
   hero.append(heroContainer);
 
-  const sideNav = createAnnotationSideNav(context, content);
   const layout = createElement('div', 'annotation-page-layout page-container');
   const stack = createElement('div', 'annotation-main-stack');
 
@@ -448,18 +433,19 @@ function renderAnnotation(context, main) {
         if (!typeInfo) {
           return;
         }
-        row.append(createAnnotationMarquee(context, content.strips?.[rowType]));
+        const gallery = createAnnotationGallery(context, content.strips?.[rowType], rowType);
+        if (gallery) {
+          row.append(gallery);
+        }
       });
     }
     modalitiesWrapper.append(section);
   });
 
   stack.append(usecases, modalitiesWrapper);
-  layout.append(sideNav, stack);
+  layout.append(stack);
 
   main.append(hero, layout, createContactCta(context));
-
-  bindAnnotationSideNav();
 }
 
 function createCollectionItem(context, item) {

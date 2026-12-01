@@ -18,7 +18,7 @@ home{hero,stats[{value,label,image}],stats_note,pillars_*,pillars[],showcase{ite
 subaru{hero,intro{history,global},tech{items[{id,image,name,text,highlight?,partnership*}]},cta}
 partners{tabs{subaru}}
 about{intro,history{lead,timeline[{year,icon,text}]},offices{items[{type,image,name,address,map_query}]},global{image,lead,countries[]}}
-services{page_title,lead,overview_note,status{open},annotation{lead,tabs,order[],highlights[],usecases,modalities[{id,label,tag,title,text,types[{id,name,images[],captions?,title,summary,points[]}]}],strips{typeId:[slots]},workflow,quality{lead,principles[],flow_image,principles_image,flow_caption,layers[]*},security{title,text,image},cta},collection{status,show_status?,lead,message,gallery[]},data_engineering{status,lead,message,gallery[]}}
+services{page_title,lead,overview_note,status{open},annotation{lead,tabs,order[],highlights[{image,title,text}],usecases{items[{image,title,text}]},modalities[{id,label,tag,title,text,types[{id,name,images[],captions?,title,summary,points[]}]}],strips{typeId:[slots]},workflow,quality{lead,principles[],flow_image,principles_image,flow_caption,layers[]*},security{title,text,image},cta},collection{status,show_status?,lead,message,gallery[]},data_engineering{status,lead,message,gallery[]}}
 why_bpo{tabs,org{lead,headcount,highlights[{value,title,text}],image},principles{items[]},workflow{lead,steps[],image_slot},quality{lead,principles[],flow_image,flow_caption},security{text,image},people{lead,steps[],images[],country_image}}
 achievements{awards{headline,headline_text,image,text,source},projects{text,stat_value,stat_label,images[],satisfaction{image,title,text}}}
 vision{direction{text,image},growth{lead,stages[{id,phase,level,title,text,image|regions[]}]}}

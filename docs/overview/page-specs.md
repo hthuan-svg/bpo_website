@@ -32,11 +32,11 @@ The header navigation and footer link are labelled Partners. Place the partner t
 Lead + overview note, three cards (images `services_overview_3d/2d`; Data Engineering has "Coming soon"), breadcrumb and service switch (Creation | Collection | Data Engineering). End with the shared Contact CTA (`home.cta`).
 
 ## Services › AI Training Data Creation (`services-annotation.html`)
-Breadcrumb Home › Services › Creation + service switch (Creation | Collection | Data Engineering). Hero (title, lead, 3 highlights).
-**Left vertical side-nav** (desktop ≥1024px): sticky, follows the screen while scrolling, scroll-spy highlight, title `ui.on_this_page`; entries in the order of `services.annotation.order` = **Use cases → Data types** (labels `services.annotation.tabs.*`). On mobile it becomes a sticky horizontal chip bar.
+Breadcrumb Home › Services › Creation + service switch (Creation | Collection | Data Engineering). Hero (title, lead, 3 highlights), each with a supplied image placed left of its text.
+No **“On this page”** side-navigation; use the full content width for the main sections. Keep the service switch (Creation | Collection | Data Engineering) below the breadcrumb.
 Sections in that same order:
-1. `#usecases` "What is labeled data used for?" (`usecases`, 4 cards) — placed **before** the work areas.
-2. `#modalities` two bands: **3D (LiDAR)** = SEGMENT, BOUNDING BOX; **2D (Image)** = SEGMENT, BOUNDING BOX, KEYPOINT, SATELLITE. Each type is a full-width row: **image(s) left, text right** (`site.config.json → layout.annotationRows`: `image-left` default or `zigzag`); lightbox on images. **Under each row a marquee strip** of 4 images from `services.annotation.strips[type.id]` (label `ui.gallery`) — placeholders for the owner to fill in.
+1. `#usecases` "What is labeled data used for?" (`usecases`, 4 cards), each icon sits in its own rounded white square tile outside the content card, in a separate left column; each tile matches the height of its content card. Place **before** the work areas on a black section background with white cards and black text. The 3 hero highlights follow the same separate-icon and content-card layout. These seven images have no placeholder label.
+2. `#modalities` two bands with black backgrounds: **3D (LiDAR)** = SEGMENT, BOUNDING BOX; **2D (Image)** = SEGMENT, BOUNDING BOX, POLYLINE (lane marking annotation), KEYPOINT, SATELLITE. Keep headings readable on the dark backgrounds and make the modality labels prominent. The POINT CLOUD and IMAGE tags use green backgrounds with black text. Each type is a full-width row: **image(s) left, text right** (`site.config.json → layout.annotationRows`: `image-left` default or `zigzag`). Work-type cards use white backgrounds with black text. Each type's illustration gallery uses adjacent image previews and a green selectable dot for each image (`ui.gallery`). All 28 gallery images are present, so they render without placeholder frames or labels.
 3. End with the shared Contact CTA (`home.cta`) spanning the full page width, with space above it after the main content.
 
 ## Services › AI Training Data Collection (`services-collection.html`)

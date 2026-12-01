@@ -370,14 +370,17 @@
       },
       "highlights": [
         {
+          "image": "services_annotation_hero_01",
           "title": "3D & 2D",
           "text": "LiDAR point clouds, camera images and satellite imagery"
         },
         {
+          "image": "services_annotation_hero_02",
           "title": "5-layer review",
           "text": "From annotator to final approval"
         },
         {
+          "image": "services_annotation_hero_03",
           "title": "550 people · 235+ projects",
           "text": "Large scale, on time, trusted by clients"
         }
@@ -463,6 +466,18 @@
               ]
             },
             {
+              "id": "polyline",
+              "name": "POLYLINE",
+              "images": [],
+              "title": "Polyline – Lane marking annotation",
+              "summary": "Trace lane markings and boundaries with connected lines to create training data for lane recognition.",
+              "points": [
+                "Annotate lane markings and lane boundaries in images",
+                "Connect points to follow each lane's shape and direction",
+                "Support AI training for lane recognition"
+              ]
+            },
+            {
               "id": "keypoint",
               "name": "KEYPOINT",
               "images": [
@@ -498,18 +513,22 @@
         "title": "What is labeled data used for?",
         "items": [
           {
+            "image": "services_annotation_usecase_01",
             "title": "Autonomous driving & ADAS",
             "text": "Helps vehicles recognize other vehicles, pedestrians, lanes and drivable areas."
           },
           {
+            "image": "services_annotation_usecase_02",
             "title": "Mapping & remote sensing",
             "text": "Satellite images and point clouds support mapping and monitoring of structures."
           },
           {
+            "image": "services_annotation_usecase_03",
             "title": "Robotics & smart cities",
             "text": "Object and space recognition for robots and traffic cameras."
           },
           {
+            "image": "services_annotation_usecase_04",
             "title": "Motion analysis",
             "text": "Body keypoints help estimate pose and movement."
           }
@@ -549,6 +568,12 @@
           "services_2d_bbox_strip_02",
           "services_2d_bbox_strip_03",
           "services_2d_bbox_strip_04"
+        ],
+        "polyline": [
+          "services_2d_polyline_strip_01",
+          "services_2d_polyline_strip_02",
+          "services_2d_polyline_strip_03",
+          "services_2d_polyline_strip_04"
         ],
         "keypoint": [
           "services_2d_keypoint_strip_01",

@@ -370,14 +370,17 @@
       },
       "highlights": [
         {
+          "image": "services_annotation_hero_01",
           "title": "3D・2D",
           "text": "LiDAR点群、カメラ画像、衛星画像"
         },
         {
+          "image": "services_annotation_hero_02",
           "title": "5層のレビュー",
           "text": "作業者から最終承認まで"
         },
         {
+          "image": "services_annotation_hero_03",
           "title": "550名・235件超",
           "text": "大規模体制・納期遵守・高い満足度"
         }
@@ -463,6 +466,18 @@
               ]
             },
             {
+              "id": "polyline",
+              "name": "POLYLINE",
+              "images": [],
+              "title": "ポリライン – 車線の注釈",
+              "summary": "画像上の車線標示や境界に沿って連続した線を引き、車線認識向けの学習データを作成します。",
+              "points": [
+                "画像上の車線標示や車線境界を注釈",
+                "点をつないで車線の形状や方向を表現",
+                "車線認識AIの学習を支援"
+              ]
+            },
+            {
               "id": "keypoint",
               "name": "KEYPOINT",
               "images": [
@@ -498,18 +513,22 @@
         "title": "ラベル付けされたデータの用途",
         "items": [
           {
+            "image": "services_annotation_usecase_01",
             "title": "自動運転・運転支援",
             "text": "他車両・歩行者・車線・走行可能領域の認識を支えます。"
           },
           {
+            "image": "services_annotation_usecase_02",
             "title": "地図・リモートセンシング",
             "text": "衛星画像や点群を地図作成や構造物の監視に活用します。"
           },
           {
+            "image": "services_annotation_usecase_03",
             "title": "ロボット・スマートシティ",
             "text": "ロボットや交通カメラの物体・空間認識に活用します。"
           },
           {
+            "image": "services_annotation_usecase_04",
             "title": "動作分析",
             "text": "身体のキーポイントから姿勢や動きを推定します。"
           }
@@ -549,6 +568,12 @@
           "services_2d_bbox_strip_02",
           "services_2d_bbox_strip_03",
           "services_2d_bbox_strip_04"
+        ],
+        "polyline": [
+          "services_2d_polyline_strip_01",
+          "services_2d_polyline_strip_02",
+          "services_2d_polyline_strip_03",
+          "services_2d_polyline_strip_04"
         ],
         "keypoint": [
           "services_2d_keypoint_strip_01",

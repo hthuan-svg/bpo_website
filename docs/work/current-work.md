@@ -78,6 +78,24 @@
 - [x] Package the current website into `dist/bpo_website_261130/` (local bundle only; not deployed)
 - [x] Allow Japanese text to wrap inside the Home Latest News cards
 - [x] Update the annotation market No. 1 news item to 2025 in all languages
+- [x] Remove the “On this page” side navigation from AI Training Data Creation and give the main content full width
+- [x] Enlarge the 2D and 3D modality labels and replace annotation image scroll strips with green dot selectors
+- [x] Show adjacent annotation illustrations partially while keeping the selected slide and dot controls
+- [x] Add the localized 2D Polyline lane-annotation work type
+- [x] Add a four-image dot-controlled illustration gallery for 2D Polyline
+- [x] Add supplied AI Training Data Creation icons, remove their placeholders, and place each icon left of its text
+- [x] Set the AI Training Data Creation Applications section background to black
+- [x] Set the 3D (LiDAR) and 2D (Image) sections on AI Training Data Creation to black backgrounds
+- [x] Set the POINT CLOUD and IMAGE tags on AI Training Data Creation to green
+- [x] Give all Applications and 3D/2D work cards a light-green background
+- [x] Place the AI Training Data Creation highlight and application icons outside their content cards on the left
+- [x] Add rounded white square tiles around the AI Training Data Creation icons
+- [x] Match each icon tile height to its content card
+- [x] Darken the Applications and 3D/2D work-card backgrounds
+- [x] Replace the Polyline illustration placeholders with the four supplied JPG images
+- [x] Remove placeholder frames and update labels from all AI work-category gallery images
+- [x] Make AI Training Data Creation gallery controls white and improve label contrast
+- [x] Restore white backgrounds for AI Training Data Creation cards and green gallery controls
 
 ## Đang làm — Revision 3 (cập nhật & tinh chỉnh theo từng trang)
 Chạy theo thứ tự. Mỗi bước: chat mới → kiểm tra Definition of done → `git commit`.

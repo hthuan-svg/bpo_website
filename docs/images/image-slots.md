@@ -2,6 +2,7 @@
 
 **Quy tắc:** tên slot = tên file (không tính đuôi) = `<trang>_<mục>_<mã>`; file nằm ở `assets/images/<trang>/`. Muốn thay ảnh: **ghi đè file cùng tên** (cùng đuôi). Ảnh giữ chỗ có khung nét đứt – sau khi thay, đặt `"placeholder": false` trong `content/images.json`.
 Ảnh đã bỏ khỏi web nằm ở `assets/images/_unused/` (không dùng).
+Các slot biểu tượng mới của trang Tạo dữ liệu mặc định dùng PNG. Nếu ảnh thay thế là JPG, giữ nguyên tên slot và đổi đuôi `src` tương ứng trong `content/images.json`.
 
 ## `common/`  (10 ảnh)
 
@@ -55,44 +56,55 @@
 | `about_timeline_2023` | `about/about_timeline_2023.png` | Lịch sử – biểu tượng năm 2023 | 190×190 |  |
 | `about_timeline_2025` | `about/about_timeline_2025.png` | Lịch sử – biểu tượng năm 2025 | 175×175 |  |
 
-## `services/`  (47 ảnh)
+## `services/`  (58 ảnh)
 
 | Slot | File | Dùng ở đâu | Kích thước | Ghi chú |
 |---|---|---|---|---|
 | `services_2d_bbox_01` | `services/services_2d_bbox_01.jpg` | Dịch vụ – ảnh chính 2D BBOX 01 | 702×377 |  |
-| `services_2d_bbox_strip_01` | `services/services_2d_bbox_strip_01.jpg` | Dịch vụ – dải ảnh chạy ngang 2D BBOX #01 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_2d_bbox_strip_02` | `services/services_2d_bbox_strip_02.jpg` | Dịch vụ – dải ảnh chạy ngang 2D BBOX #02 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_2d_bbox_strip_03` | `services/services_2d_bbox_strip_03.jpg` | Dịch vụ – dải ảnh chạy ngang 2D BBOX #03 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_2d_bbox_strip_04` | `services/services_2d_bbox_strip_04.jpg` | Dịch vụ – dải ảnh chạy ngang 2D BBOX #04 | 1200×675 | **Ảnh giữ chỗ** |
+| `services_2d_bbox_strip_01` | `services/services_2d_bbox_strip_01.jpg` | Dịch vụ – thư viện ảnh 2D BBOX #01 | 1200×675 |  |
+| `services_2d_bbox_strip_02` | `services/services_2d_bbox_strip_02.jpg` | Dịch vụ – thư viện ảnh 2D BBOX #02 | 1200×675 |  |
+| `services_2d_bbox_strip_03` | `services/services_2d_bbox_strip_03.jpg` | Dịch vụ – thư viện ảnh 2D BBOX #03 | 1200×675 |  |
+| `services_2d_bbox_strip_04` | `services/services_2d_bbox_strip_04.jpg` | Dịch vụ – thư viện ảnh 2D BBOX #04 | 1200×675 |  |
 | `services_2d_keypoint_01` | `services/services_2d_keypoint_01.jpg` | Dịch vụ – ảnh chính 2D KEYPOINT 01 | 680×453 |  |
-| `services_2d_keypoint_strip_01` | `services/services_2d_keypoint_strip_01.jpg` | Dịch vụ – dải ảnh chạy ngang 2D KEYPOINT #01 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_2d_keypoint_strip_02` | `services/services_2d_keypoint_strip_02.jpg` | Dịch vụ – dải ảnh chạy ngang 2D KEYPOINT #02 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_2d_keypoint_strip_03` | `services/services_2d_keypoint_strip_03.jpg` | Dịch vụ – dải ảnh chạy ngang 2D KEYPOINT #03 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_2d_keypoint_strip_04` | `services/services_2d_keypoint_strip_04.jpg` | Dịch vụ – dải ảnh chạy ngang 2D KEYPOINT #04 | 1200×675 | **Ảnh giữ chỗ** |
+| `services_2d_keypoint_strip_01` | `services/services_2d_keypoint_strip_01.jpg` | Dịch vụ – thư viện ảnh 2D KEYPOINT #01 | 1200×675 |  |
+| `services_2d_keypoint_strip_02` | `services/services_2d_keypoint_strip_02.jpg` | Dịch vụ – thư viện ảnh 2D KEYPOINT #02 | 1200×675 |  |
+| `services_2d_keypoint_strip_03` | `services/services_2d_keypoint_strip_03.jpg` | Dịch vụ – thư viện ảnh 2D KEYPOINT #03 | 1200×675 |  |
+| `services_2d_keypoint_strip_04` | `services/services_2d_keypoint_strip_04.jpg` | Dịch vụ – thư viện ảnh 2D KEYPOINT #04 | 1200×675 |  |
+| `services_2d_polyline_strip_01` | `services/services_2d_polyline_strip_01.jpg` | Dịch vụ – thư viện ảnh Polyline chú thích làn đường #01 | — |  |
+| `services_2d_polyline_strip_02` | `services/services_2d_polyline_strip_02.jpg` | Dịch vụ – thư viện ảnh Polyline chú thích làn đường #02 | — |  |
+| `services_2d_polyline_strip_03` | `services/services_2d_polyline_strip_03.jpg` | Dịch vụ – thư viện ảnh Polyline chú thích làn đường #03 | — |  |
+| `services_2d_polyline_strip_04` | `services/services_2d_polyline_strip_04.jpg` | Dịch vụ – thư viện ảnh Polyline chú thích làn đường #04 | — |  |
 | `services_2d_satellite_01` | `services/services_2d_satellite_01.jpg` | Dịch vụ – ảnh chính 2D SATELLITE 01 | 1400×1230 |  |
 | `services_2d_satellite_02` | `services/services_2d_satellite_02.jpg` | Dịch vụ – ảnh chính 2D SATELLITE 02 | 1400×1227 |  |
-| `services_2d_satellite_strip_01` | `services/services_2d_satellite_strip_01.jpg` | Dịch vụ – dải ảnh chạy ngang 2D SATELLITE #01 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_2d_satellite_strip_02` | `services/services_2d_satellite_strip_02.jpg` | Dịch vụ – dải ảnh chạy ngang 2D SATELLITE #02 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_2d_satellite_strip_03` | `services/services_2d_satellite_strip_03.jpg` | Dịch vụ – dải ảnh chạy ngang 2D SATELLITE #03 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_2d_satellite_strip_04` | `services/services_2d_satellite_strip_04.jpg` | Dịch vụ – dải ảnh chạy ngang 2D SATELLITE #04 | 1200×675 | **Ảnh giữ chỗ** |
+| `services_2d_satellite_strip_01` | `services/services_2d_satellite_strip_01.jpg` | Dịch vụ – thư viện ảnh 2D SATELLITE #01 | 1200×675 |  |
+| `services_2d_satellite_strip_02` | `services/services_2d_satellite_strip_02.jpg` | Dịch vụ – thư viện ảnh 2D SATELLITE #02 | 1200×675 |  |
+| `services_2d_satellite_strip_03` | `services/services_2d_satellite_strip_03.jpg` | Dịch vụ – thư viện ảnh 2D SATELLITE #03 | 1200×675 |  |
+| `services_2d_satellite_strip_04` | `services/services_2d_satellite_strip_04.jpg` | Dịch vụ – thư viện ảnh 2D SATELLITE #04 | 1200×675 |  |
 | `services_2d_segment_01` | `services/services_2d_segment_01.jpg` | Dịch vụ – ảnh chính 2D SEGMENT 01 | 719×540 |  |
 | `services_2d_segment_02` | `services/services_2d_segment_02.jpg` | Dịch vụ – ảnh chính 2D SEGMENT 02 | 719×540 |  |
-| `services_2d_segment_strip_01` | `services/services_2d_segment_strip_01.jpg` | Dịch vụ – dải ảnh chạy ngang 2D SEGMENT #01 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_2d_segment_strip_02` | `services/services_2d_segment_strip_02.jpg` | Dịch vụ – dải ảnh chạy ngang 2D SEGMENT #02 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_2d_segment_strip_03` | `services/services_2d_segment_strip_03.jpg` | Dịch vụ – dải ảnh chạy ngang 2D SEGMENT #03 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_2d_segment_strip_04` | `services/services_2d_segment_strip_04.jpg` | Dịch vụ – dải ảnh chạy ngang 2D SEGMENT #04 | 1200×675 | **Ảnh giữ chỗ** |
+| `services_2d_segment_strip_01` | `services/services_2d_segment_strip_01.jpg` | Dịch vụ – thư viện ảnh 2D SEGMENT #01 | 1200×675 |  |
+| `services_2d_segment_strip_02` | `services/services_2d_segment_strip_02.jpg` | Dịch vụ – thư viện ảnh 2D SEGMENT #02 | 1200×675 |  |
+| `services_2d_segment_strip_03` | `services/services_2d_segment_strip_03.jpg` | Dịch vụ – thư viện ảnh 2D SEGMENT #03 | 1200×675 |  |
+| `services_2d_segment_strip_04` | `services/services_2d_segment_strip_04.jpg` | Dịch vụ – thư viện ảnh 2D SEGMENT #04 | 1200×675 |  |
 | `services_3d_bbox_01` | `services/services_3d_bbox_01.jpg` | Dịch vụ – ảnh chính 3D BBOX 01 | 1220×776 |  |
 | `services_3d_bbox_02` | `services/services_3d_bbox_02.jpg` | Dịch vụ – ảnh chính 3D BBOX 02 | 1217×773 |  |
-| `services_3d_bbox_strip_01` | `services/services_3d_bbox_strip_01.jpg` | Dịch vụ – dải ảnh chạy ngang 3D BBOX #01 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_3d_bbox_strip_02` | `services/services_3d_bbox_strip_02.jpg` | Dịch vụ – dải ảnh chạy ngang 3D BBOX #02 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_3d_bbox_strip_03` | `services/services_3d_bbox_strip_03.jpg` | Dịch vụ – dải ảnh chạy ngang 3D BBOX #03 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_3d_bbox_strip_04` | `services/services_3d_bbox_strip_04.jpg` | Dịch vụ – dải ảnh chạy ngang 3D BBOX #04 | 1200×675 | **Ảnh giữ chỗ** |
+| `services_3d_bbox_strip_01` | `services/services_3d_bbox_strip_01.jpg` | Dịch vụ – thư viện ảnh 3D BBOX #01 | 1200×675 |  |
+| `services_3d_bbox_strip_02` | `services/services_3d_bbox_strip_02.jpg` | Dịch vụ – thư viện ảnh 3D BBOX #02 | 1200×675 |  |
+| `services_3d_bbox_strip_03` | `services/services_3d_bbox_strip_03.jpg` | Dịch vụ – thư viện ảnh 3D BBOX #03 | 1200×675 |  |
+| `services_3d_bbox_strip_04` | `services/services_3d_bbox_strip_04.jpg` | Dịch vụ – thư viện ảnh 3D BBOX #04 | 1200×675 |  |
 | `services_3d_segment_01` | `services/services_3d_segment_01.jpg` | Dịch vụ – ảnh chính 3D SEGMENT 01 | 1213×549 |  |
 | `services_3d_segment_02` | `services/services_3d_segment_02.jpg` | Dịch vụ – ảnh chính 3D SEGMENT 02 | 1143×540 |  |
-| `services_3d_segment_strip_01` | `services/services_3d_segment_strip_01.jpg` | Dịch vụ – dải ảnh chạy ngang 3D SEGMENT #01 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_3d_segment_strip_02` | `services/services_3d_segment_strip_02.jpg` | Dịch vụ – dải ảnh chạy ngang 3D SEGMENT #02 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_3d_segment_strip_03` | `services/services_3d_segment_strip_03.jpg` | Dịch vụ – dải ảnh chạy ngang 3D SEGMENT #03 | 1200×675 | **Ảnh giữ chỗ** |
-| `services_3d_segment_strip_04` | `services/services_3d_segment_strip_04.jpg` | Dịch vụ – dải ảnh chạy ngang 3D SEGMENT #04 | 1200×675 | **Ảnh giữ chỗ** |
+| `services_3d_segment_strip_01` | `services/services_3d_segment_strip_01.jpg` | Dịch vụ – thư viện ảnh 3D SEGMENT #01 | 1200×675 |  |
+| `services_3d_segment_strip_02` | `services/services_3d_segment_strip_02.jpg` | Dịch vụ – thư viện ảnh 3D SEGMENT #02 | 1200×675 |  |
+| `services_3d_segment_strip_03` | `services/services_3d_segment_strip_03.jpg` | Dịch vụ – thư viện ảnh 3D SEGMENT #03 | 1200×675 |  |
+| `services_3d_segment_strip_04` | `services/services_3d_segment_strip_04.jpg` | Dịch vụ – thư viện ảnh 3D SEGMENT #04 | 1200×675 |  |
+| `services_annotation_hero_01` | `services/services_annotation_hero_01.png` | Tạo dữ liệu – điểm nổi bật 3D và 2D | 512×512 |  |
+| `services_annotation_hero_02` | `services/services_annotation_hero_02.png` | Tạo dữ liệu – điểm nổi bật kiểm tra 5 lớp | 512×512 |  |
+| `services_annotation_hero_03` | `services/services_annotation_hero_03.png` | Tạo dữ liệu – điểm nổi bật nhân sự và dự án | 256×256 |  |
+| `services_annotation_usecase_01` | `services/services_annotation_usecase_01.png` | Ứng dụng – xe tự lái và hỗ trợ lái | 512×512 |  |
+| `services_annotation_usecase_02` | `services/services_annotation_usecase_02.png` | Ứng dụng – bản đồ và viễn thám | 447×447 |  |
+| `services_annotation_usecase_03` | `services/services_annotation_usecase_03.png` | Ứng dụng – robot và thành phố thông minh | 256×256 |  |
+| `services_annotation_usecase_04` | `services/services_annotation_usecase_04.png` | Ứng dụng – phân tích chuyển động | 512×512 |  |
 | `services_collection_01` | `services/services_collection_01.jpg` | Thu thập dữ liệu – ô ảnh 1 | 1200×800 | **Ảnh giữ chỗ** |
 | `services_collection_02` | `services/services_collection_02.jpg` | Thu thập dữ liệu – ô ảnh 2 | 1200×800 | **Ảnh giữ chỗ** |
 | `services_collection_03` | `services/services_collection_03.jpg` | Thu thập dữ liệu – ô ảnh 3 | 1200×800 | **Ảnh giữ chỗ** |

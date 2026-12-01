@@ -612,7 +612,7 @@
         "en": "3D SEGMENT illustration 01",
         "ja": "3D SEGMENT イメージ01"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_3d_segment_strip_02": {
       "src": "assets/images/services/services_3d_segment_strip_02.jpg",
@@ -621,7 +621,7 @@
         "en": "3D SEGMENT illustration 02",
         "ja": "3D SEGMENT イメージ02"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_3d_segment_strip_03": {
       "src": "assets/images/services/services_3d_segment_strip_03.jpg",
@@ -630,7 +630,7 @@
         "en": "3D SEGMENT illustration 03",
         "ja": "3D SEGMENT イメージ03"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_3d_segment_strip_04": {
       "src": "assets/images/services/services_3d_segment_strip_04.jpg",
@@ -639,7 +639,7 @@
         "en": "3D SEGMENT illustration 04",
         "ja": "3D SEGMENT イメージ04"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_3d_bbox_strip_01": {
       "src": "assets/images/services/services_3d_bbox_strip_01.jpg",
@@ -648,7 +648,7 @@
         "en": "3D BBOX illustration 01",
         "ja": "3D BBOX イメージ01"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_3d_bbox_strip_02": {
       "src": "assets/images/services/services_3d_bbox_strip_02.jpg",
@@ -657,7 +657,7 @@
         "en": "3D BBOX illustration 02",
         "ja": "3D BBOX イメージ02"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_3d_bbox_strip_03": {
       "src": "assets/images/services/services_3d_bbox_strip_03.jpg",
@@ -666,7 +666,7 @@
         "en": "3D BBOX illustration 03",
         "ja": "3D BBOX イメージ03"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_3d_bbox_strip_04": {
       "src": "assets/images/services/services_3d_bbox_strip_04.jpg",
@@ -675,7 +675,7 @@
         "en": "3D BBOX illustration 04",
         "ja": "3D BBOX イメージ04"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_2d_segment_strip_01": {
       "src": "assets/images/services/services_2d_segment_strip_01.jpg",
@@ -684,7 +684,7 @@
         "en": "2D SEGMENT illustration 01",
         "ja": "2D SEGMENT イメージ01"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_2d_segment_strip_02": {
       "src": "assets/images/services/services_2d_segment_strip_02.jpg",
@@ -693,7 +693,7 @@
         "en": "2D SEGMENT illustration 02",
         "ja": "2D SEGMENT イメージ02"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_2d_segment_strip_03": {
       "src": "assets/images/services/services_2d_segment_strip_03.jpg",
@@ -702,7 +702,7 @@
         "en": "2D SEGMENT illustration 03",
         "ja": "2D SEGMENT イメージ03"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_2d_segment_strip_04": {
       "src": "assets/images/services/services_2d_segment_strip_04.jpg",
@@ -711,7 +711,7 @@
         "en": "2D SEGMENT illustration 04",
         "ja": "2D SEGMENT イメージ04"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_2d_bbox_strip_01": {
       "src": "assets/images/services/services_2d_bbox_strip_01.jpg",
@@ -720,7 +720,7 @@
         "en": "2D BBOX illustration 01",
         "ja": "2D BBOX イメージ01"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_2d_bbox_strip_02": {
       "src": "assets/images/services/services_2d_bbox_strip_02.jpg",
@@ -729,7 +729,7 @@
         "en": "2D BBOX illustration 02",
         "ja": "2D BBOX イメージ02"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_2d_bbox_strip_03": {
       "src": "assets/images/services/services_2d_bbox_strip_03.jpg",
@@ -738,7 +738,7 @@
         "en": "2D BBOX illustration 03",
         "ja": "2D BBOX イメージ03"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_2d_bbox_strip_04": {
       "src": "assets/images/services/services_2d_bbox_strip_04.jpg",
@@ -747,7 +747,7 @@
         "en": "2D BBOX illustration 04",
         "ja": "2D BBOX イメージ04"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_2d_keypoint_strip_01": {
       "src": "assets/images/services/services_2d_keypoint_strip_01.jpg",
@@ -756,7 +756,7 @@
         "en": "2D KEYPOINT illustration 01",
         "ja": "2D KEYPOINT イメージ01"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_2d_keypoint_strip_02": {
       "src": "assets/images/services/services_2d_keypoint_strip_02.jpg",
@@ -765,7 +765,7 @@
         "en": "2D KEYPOINT illustration 02",
         "ja": "2D KEYPOINT イメージ02"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_2d_keypoint_strip_03": {
       "src": "assets/images/services/services_2d_keypoint_strip_03.jpg",
@@ -774,7 +774,7 @@
         "en": "2D KEYPOINT illustration 03",
         "ja": "2D KEYPOINT イメージ03"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_2d_keypoint_strip_04": {
       "src": "assets/images/services/services_2d_keypoint_strip_04.jpg",
@@ -783,7 +783,43 @@
         "en": "2D KEYPOINT illustration 04",
         "ja": "2D KEYPOINT イメージ04"
       },
-      "placeholder": true
+      "placeholder": false
+    },
+    "services_2d_polyline_strip_01": {
+      "src": "assets/images/services/services_2d_polyline_strip_01.jpg",
+      "alt": {
+        "vi": "Chú thích Polyline làn đường trên ảnh camera ban ngày",
+        "en": "Polyline lane annotation on a daytime dashcam image",
+        "ja": "昼間のドライブレコーダー画像におけるポリライン車線注釈"
+      },
+      "placeholder": false
+    },
+    "services_2d_polyline_strip_02": {
+      "src": "assets/images/services/services_2d_polyline_strip_02.jpg",
+      "alt": {
+        "vi": "Chú thích Polyline làn đường tại giao lộ",
+        "en": "Polyline lane annotation at an intersection",
+        "ja": "交差点におけるポリライン車線注釈"
+      },
+      "placeholder": false
+    },
+    "services_2d_polyline_strip_03": {
+      "src": "assets/images/services/services_2d_polyline_strip_03.jpg",
+      "alt": {
+        "vi": "Chú thích Polyline làn đường trên ảnh camera ban đêm",
+        "en": "Polyline lane annotation on a nighttime dashcam image",
+        "ja": "夜間のドライブレコーダー画像におけるポリライン車線注釈"
+      },
+      "placeholder": false
+    },
+    "services_2d_polyline_strip_04": {
+      "src": "assets/images/services/services_2d_polyline_strip_04.jpg",
+      "alt": {
+        "vi": "Chú thích Polyline làn đường trên đường cao tốc",
+        "en": "Polyline lane annotation on a highway",
+        "ja": "高速道路におけるポリライン車線注釈"
+      },
+      "placeholder": false
     },
     "services_2d_satellite_strip_01": {
       "src": "assets/images/services/services_2d_satellite_strip_01.jpg",
@@ -792,7 +828,7 @@
         "en": "2D SATELLITE illustration 01",
         "ja": "2D SATELLITE イメージ01"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_2d_satellite_strip_02": {
       "src": "assets/images/services/services_2d_satellite_strip_02.jpg",
@@ -801,7 +837,7 @@
         "en": "2D SATELLITE illustration 02",
         "ja": "2D SATELLITE イメージ02"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_2d_satellite_strip_03": {
       "src": "assets/images/services/services_2d_satellite_strip_03.jpg",
@@ -810,7 +846,7 @@
         "en": "2D SATELLITE illustration 03",
         "ja": "2D SATELLITE イメージ03"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_2d_satellite_strip_04": {
       "src": "assets/images/services/services_2d_satellite_strip_04.jpg",
@@ -819,7 +855,7 @@
         "en": "2D SATELLITE illustration 04",
         "ja": "2D SATELLITE イメージ04"
       },
-      "placeholder": true
+      "placeholder": false
     },
     "services_quality_flow": {
       "src": "assets/images/services/services_quality_flow.jpg",
@@ -829,6 +865,83 @@
         "ja": "品質管理プロセスの図解"
       },
       "placeholder": true
+    },
+    "services_annotation_hero_01": {
+      "src": "assets/images/services/services_annotation_hero_01.png",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "vi": "Biểu tượng minh họa dữ liệu 3D và 2D",
+        "en": "Icon illustrating 3D and 2D data",
+        "ja": "3D・2Dデータのアイコン"
+      },
+      "placeholder": false
+    },
+    "services_annotation_hero_02": {
+      "src": "assets/images/services/services_annotation_hero_02.png",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "vi": "Biểu tượng minh họa quy trình kiểm tra 5 lớp",
+        "en": "Icon illustrating the five-layer review process",
+        "ja": "5層レビュー工程のアイコン"
+      },
+      "placeholder": false
+    },
+    "services_annotation_hero_03": {
+      "src": "assets/images/services/services_annotation_hero_03.png",
+      "width": 256,
+      "height": 256,
+      "alt": {
+        "vi": "Biểu tượng minh họa quy mô nhân sự và dự án",
+        "en": "Icon illustrating team and project capacity",
+        "ja": "スタッフ数とプロジェクト規模のアイコン"
+      },
+      "placeholder": false
+    },
+    "services_annotation_usecase_01": {
+      "src": "assets/images/services/services_annotation_usecase_01.png",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "vi": "Biểu tượng ứng dụng xe tự lái và hỗ trợ lái",
+        "en": "Autonomous driving and driver assistance icon",
+        "ja": "自動運転・運転支援のアイコン"
+      },
+      "placeholder": false
+    },
+    "services_annotation_usecase_02": {
+      "src": "assets/images/services/services_annotation_usecase_02.png",
+      "width": 447,
+      "height": 447,
+      "alt": {
+        "vi": "Biểu tượng ứng dụng bản đồ và viễn thám",
+        "en": "Mapping and remote sensing icon",
+        "ja": "地図・リモートセンシングのアイコン"
+      },
+      "placeholder": false
+    },
+    "services_annotation_usecase_03": {
+      "src": "assets/images/services/services_annotation_usecase_03.png",
+      "width": 256,
+      "height": 256,
+      "alt": {
+        "vi": "Biểu tượng ứng dụng robot và thành phố thông minh",
+        "en": "Robotics and smart cities icon",
+        "ja": "ロボット・スマートシティのアイコン"
+      },
+      "placeholder": false
+    },
+    "services_annotation_usecase_04": {
+      "src": "assets/images/services/services_annotation_usecase_04.png",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "vi": "Biểu tượng ứng dụng phân tích chuyển động",
+        "en": "Motion analysis icon",
+        "ja": "動作分析のアイコン"
+      },
+      "placeholder": false
     },
     "services_security_image": {
       "src": "assets/images/services/services_security_image.jpg",
